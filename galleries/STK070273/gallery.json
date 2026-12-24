@@ -1,0 +1,245 @@
+{
+ "stock": "STK070273",
+ "vin": "5YJ3E1EA6SF070273",
+ "source_dir": "/workspace/manheim-photos/5YJ3E1EA6SF070273",
+ "total": 29,
+ "exteriors": 8,
+ "interiors_details": 20,
+ "hero_basis": "published_branded_hero_prepended",
+ "order": [
+  {
+   "position": 1,
+   "file": "01_exterior_hero.jpg",
+   "cls": "exterior",
+   "source": "STK070273.jpg",
+   "why": "published_branded_hero",
+   "basis": "published_branded_hero"
+  },
+  {
+   "position": 2,
+   "file": "02_exterior.jpg",
+   "cls": "exterior",
+   "source": "01_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 3,
+   "file": "03_exterior.jpg",
+   "cls": "exterior",
+   "source": "02_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 4,
+   "file": "04_exterior.jpg",
+   "cls": "exterior",
+   "source": "03_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 5,
+   "file": "05_exterior.jpg",
+   "cls": "exterior",
+   "source": "04_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 6,
+   "file": "06_exterior.jpg",
+   "cls": "exterior",
+   "source": "05_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 7,
+   "file": "07_exterior.jpg",
+   "cls": "exterior",
+   "source": "06_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 8,
+   "file": "08_exterior.jpg",
+   "cls": "exterior",
+   "source": "07_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 9,
+   "file": "09_exterior.jpg",
+   "cls": "exterior",
+   "source": "08_EXT.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 10,
+   "file": "10_detail.jpg",
+   "cls": "detail",
+   "source": "09_EXT.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 11,
+   "file": "11_detail.jpg",
+   "cls": "detail",
+   "source": "10_EXT.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 12,
+   "file": "12_detail.jpg",
+   "cls": "detail",
+   "source": "11_EXT.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 13,
+   "file": "13_detail.jpg",
+   "cls": "detail",
+   "source": "12_EXT.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 14,
+   "file": "14_interior.jpg",
+   "cls": "interior",
+   "source": "13_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 15,
+   "file": "15_interior.jpg",
+   "cls": "interior",
+   "source": "14_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 16,
+   "file": "16_interior.jpg",
+   "cls": "interior",
+   "source": "15_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 17,
+   "file": "17_interior.jpg",
+   "cls": "interior",
+   "source": "16_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 18,
+   "file": "18_interior.jpg",
+   "cls": "interior",
+   "source": "17_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 19,
+   "file": "19_interior.jpg",
+   "cls": "interior",
+   "source": "18_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 20,
+   "file": "20_interior.jpg",
+   "cls": "interior",
+   "source": "19_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 21,
+   "file": "21_interior.jpg",
+   "cls": "interior",
+   "source": "20_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 22,
+   "file": "22_detail.jpg",
+   "cls": "detail",
+   "source": "21_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 23,
+   "file": "23_detail.jpg",
+   "cls": "detail",
+   "source": "22_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 24,
+   "file": "24_interior.jpg",
+   "cls": "interior",
+   "source": "23_INT.jpg",
+   "why": "source_tag_INT",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 25,
+   "file": "25_detail.jpg",
+   "cls": "detail",
+   "source": "24_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 26,
+   "file": "26_detail.jpg",
+   "cls": "detail",
+   "source": "25_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 27,
+   "file": "27_detail.jpg",
+   "cls": "detail",
+   "source": "26_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 28,
+   "file": "28_detail.jpg",
+   "cls": "detail",
+   "source": "27_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 29,
+   "file": "29_detail.jpg",
+   "cls": "detail",
+   "source": "28_MISC.jpg",
+   "why": "source_tag_MISC",
+   "basis": "original_bytes"
+  }
+ ],
+ "secs": 133.3,
+ "ts": "2026-12-24T14:42:30-0500"
+}

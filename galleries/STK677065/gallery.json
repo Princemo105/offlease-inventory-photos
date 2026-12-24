@@ -1,0 +1,237 @@
+{
+ "stock": "STK677065",
+ "vin": "5YJ3E1EA0PF677065",
+ "source_dir": "/workspace/missing-photos/images/5YJ3E1EA0PF677065",
+ "total": 28,
+ "exteriors": 7,
+ "interiors_details": 20,
+ "hero_basis": "published_hero_source",
+ "order": [
+  {
+   "position": 1,
+   "file": "01_exterior_hero.jpg",
+   "cls": "exterior",
+   "source": "01_20261208135513-c8e9f304-711e-47f1-97ff-7f443cacab1e.jpg",
+   "why": "vision:exterior_full",
+   "basis": "published_branded_hero"
+  },
+  {
+   "position": 2,
+   "file": "02_exterior.jpg",
+   "cls": "exterior",
+   "source": "02_20261208135512-415c2f5e-0418-4db3-a4cb-34f72a023b0e.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 3,
+   "file": "03_exterior.jpg",
+   "cls": "exterior",
+   "source": "03_20261208135512-e0a52014-965b-4451-bcec-b53d9c36052e.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 4,
+   "file": "04_exterior.jpg",
+   "cls": "exterior",
+   "source": "04_20261208135512-1f6cca9b-0c42-44fb-a4f3-ce35ef257cc6.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 5,
+   "file": "05_exterior.jpg",
+   "cls": "exterior",
+   "source": "05_20261208135512-4d25d018-2082-4d79-b19e-eb266acb8aa2.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 6,
+   "file": "06_exterior.jpg",
+   "cls": "exterior",
+   "source": "06_20261208135512-18180d8b-9ef9-4e34-a3d5-6301ff6f52ef.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 7,
+   "file": "07_exterior.jpg",
+   "cls": "exterior",
+   "source": "07_20261208135513-55bdc6a7-4c0b-4057-b20b-dfc9667248b9.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 8,
+   "file": "08_exterior.jpg",
+   "cls": "exterior",
+   "source": "08_20261208135512-e2c60b27-0d31-4019-92ce-a17fdc29c412.jpg",
+   "why": "vision:exterior_full",
+   "basis": "studio_composite"
+  },
+  {
+   "position": 9,
+   "file": "09_detail.jpg",
+   "cls": "detail",
+   "source": "09_20261208135513-c4cc0417-2e68-4f3c-aa79-6b4419048aa7.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 10,
+   "file": "10_detail.jpg",
+   "cls": "detail",
+   "source": "10_20261208135512-e8b8bbe8-4c4d-4f49-8e21-859ba6771863.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 11,
+   "file": "11_detail.jpg",
+   "cls": "detail",
+   "source": "11_20261208135513-04d46638-efde-48d1-bbb8-ada1172ad5e8.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 12,
+   "file": "12_detail.jpg",
+   "cls": "detail",
+   "source": "12_20261208135513-d17a78d9-b9d4-47d4-8bb1-dd891637c7e9.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 13,
+   "file": "13_interior.jpg",
+   "cls": "interior",
+   "source": "13_20261208134706-f2c7e4da-8716-477d-bacc-80d88f35d81e.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 14,
+   "file": "14_interior.jpg",
+   "cls": "interior",
+   "source": "14_20261208134706-dda142a8-7261-477d-af1b-f3225d7e2302.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 15,
+   "file": "15_detail.jpg",
+   "cls": "detail",
+   "source": "15_20261208134705-704bb137-d1c5-4a2a-a7be-f8559801037d.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 16,
+   "file": "16_interior.jpg",
+   "cls": "interior",
+   "source": "16_20261208134705-3c27f556-cc4b-44a2-bb2a-62dc74e033b0.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 17,
+   "file": "17_interior.jpg",
+   "cls": "interior",
+   "source": "17_20261208134706-e28f979c-f6c0-45e4-9b79-e6fd247d4a02.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 18,
+   "file": "18_detail.jpg",
+   "cls": "detail",
+   "source": "18_20261208134706-174c4ff5-9389-4d35-b347-e7a874c986df.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 19,
+   "file": "19_interior.jpg",
+   "cls": "interior",
+   "source": "19_20261208134705-e7ecd361-925d-4b49-a8db-889190eb92f0.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 20,
+   "file": "20_interior.jpg",
+   "cls": "interior",
+   "source": "20_20261208134706-9266153d-3df8-447c-87a2-34afdae4b1ad.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 21,
+   "file": "21_detail.jpg",
+   "cls": "detail",
+   "source": "21_20261208134706-6e82505c-341b-4a0f-94cb-3647330cf2f0.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 22,
+   "file": "22_interior.jpg",
+   "cls": "interior",
+   "source": "22_20261208134706-870cc82c-aaf0-4a71-a47c-e6a8393cc25f.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 23,
+   "file": "23_interior.jpg",
+   "cls": "interior",
+   "source": "23_20261208134705-730e6d17-0e92-442c-ba75-6959434ba2f3.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 24,
+   "file": "24_detail.jpg",
+   "cls": "detail",
+   "source": "24_20261205135518-1d46af43-79d7-471c-93c4-ee5d612be7ec.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 25,
+   "file": "25_detail.jpg",
+   "cls": "detail",
+   "source": "25_20261205135518-c2c0fc3c-1a22-4b6a-85ec-1ce05d2be4f4.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 26,
+   "file": "26_detail.jpg",
+   "cls": "detail",
+   "source": "26_20261205135518-b41e32d3-bc79-48d1-938d-0dbbe5a266ca.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 27,
+   "file": "27_detail.jpg",
+   "cls": "detail",
+   "source": "27_20261205135518-858b0740-f01a-4310-a4f3-c626c5cf66c7.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes"
+  },
+  {
+   "position": 28,
+   "file": "28_interior.jpg",
+   "cls": "interior",
+   "source": "28_20261208135512-6e0ee29c-6f1c-4ade-97ba-09118aaacaa2.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes"
+  }
+ ],
+ "secs": 104.4,
+ "ts": "2026-12-24T14:20:40-0500"
+}
