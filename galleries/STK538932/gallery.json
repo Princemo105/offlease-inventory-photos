@@ -1,0 +1,90 @@
+{
+ "stock": "STK538932",
+ "vin": "7SAYGDEFXNF538932",
+ "source_dir": "/workspace/photo-standard/dc-pulls/STK538932",
+ "total": 16,
+ "hero_basis": "dealercenter_first_clean_photo",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "order": [
+  {
+   "position": 1,
+   "file": "01_exterior_hero.jpg",
+   "source": "01.jpg"
+  },
+  {
+   "position": 2,
+   "file": "02_exterior.jpg",
+   "source": "02.jpg"
+  },
+  {
+   "position": 3,
+   "file": "03_exterior.jpg",
+   "source": "03.jpg"
+  },
+  {
+   "position": 4,
+   "file": "04_exterior.jpg",
+   "source": "04.jpg"
+  },
+  {
+   "position": 5,
+   "file": "05_exterior.jpg",
+   "source": "05.jpg"
+  },
+  {
+   "position": 6,
+   "file": "06_exterior.jpg",
+   "source": "06.jpg"
+  },
+  {
+   "position": 7,
+   "file": "07_exterior.jpg",
+   "source": "07.jpg"
+  },
+  {
+   "position": 8,
+   "file": "08_exterior.jpg",
+   "source": "08.jpg"
+  },
+  {
+   "position": 9,
+   "file": "09_exterior.jpg",
+   "source": "09.jpg"
+  },
+  {
+   "position": 10,
+   "file": "10_exterior.jpg",
+   "source": "10.jpg"
+  },
+  {
+   "position": 11,
+   "file": "11_exterior.jpg",
+   "source": "11.jpg"
+  },
+  {
+   "position": 12,
+   "file": "12_exterior.jpg",
+   "source": "12.jpg"
+  },
+  {
+   "position": 13,
+   "file": "13_exterior.jpg",
+   "source": "13.jpg"
+  },
+  {
+   "position": 14,
+   "file": "14_exterior.jpg",
+   "source": "14.jpg"
+  },
+  {
+   "position": 15,
+   "file": "15_exterior.jpg",
+   "source": "15.jpg"
+  },
+  {
+   "position": 16,
+   "file": "16_exterior.jpg",
+   "source": "16.jpg"
+  }
+ ]
+}
