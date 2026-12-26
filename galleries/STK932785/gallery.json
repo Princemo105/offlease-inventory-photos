@@ -2,9 +2,9 @@
  "stock": "STK932785",
  "vin": "7SAYGDED8PF932785",
  "source_dir": "/workspace/missing-photos/images/7SAYGDED8PF932785",
- "total": 25,
- "exteriors": 7,
- "interiors_details": 17,
+ "total": 24,
+ "exteriors": 8,
+ "interiors_details": 16,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -198,16 +198,16 @@
    "source": "24_20261207150647-a6a74c50-1da9-4ef3-b8d0-16f1f93fb12e.jpg",
    "why": "vision:document_label_or_screen",
    "basis": "original_bytes"
-  },
-  {
-   "position": 25,
-   "file": "25_detail.jpg",
-   "cls": "detail",
-   "source": "25_20261209194037-4fa7f46d-12c7-4c92-9167-ec44c6aeda16.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
   }
  ],
  "secs": 121.5,
- "ts": "2026-12-24T14:35:48-0500"
+ "ts": "2026-12-24T14:35:48-0500",
+ "metadata_sync": {
+  "synced_at": "2026-12-26",
+  "reason": "gallery.json disagreed with JPG files on disk after earlier frame drops/renumbering; metadata synced to disk, no image changes",
+  "previous_total": 25,
+  "dropped_from_metadata": [
+   "25_detail.jpg"
+  ]
+ }
 }

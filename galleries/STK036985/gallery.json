@@ -2,9 +2,9 @@
  "stock": "STK036985",
  "vin": "WDC0G4JB4JV036985",
  "source_dir": "/workspace/missing-photos/images/WDC0G4JB4JV036985",
- "total": 21,
- "exteriors": 5,
- "interiors_details": 15,
+ "total": 20,
+ "exteriors": 6,
+ "interiors_details": 14,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -145,37 +145,40 @@
   },
   {
    "position": 18,
-   "file": "18_interior.jpg",
-   "cls": "interior",
-   "source": "18_20261015181531-717df9b3-9363-479d-b696-2f99c493fc59.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "file": "18_detail.jpg",
+   "cls": "detail",
+   "source": "19_20261015181530-b195f4d9-000e-4bbe-b5a0-fef73ba306e8.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes",
+   "previous_file": "19_detail.jpg"
   },
   {
    "position": 19,
    "file": "19_detail.jpg",
    "cls": "detail",
-   "source": "19_20261015181530-b195f4d9-000e-4bbe-b5a0-fef73ba306e8.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "source": "20_20261015181531-fa529b72-0f92-4928-8006-4c41c6337597.jpg",
+   "why": "vision:detail_closeup",
+   "basis": "original_bytes",
+   "previous_file": "20_detail.jpg"
   },
   {
    "position": 20,
-   "file": "20_detail.jpg",
-   "cls": "detail",
-   "source": "20_20261015181531-fa529b72-0f92-4928-8006-4c41c6337597.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 21,
-   "file": "21_interior.jpg",
+   "file": "20_interior.jpg",
    "cls": "interior",
    "source": "21_20261015171732-5f317465-bdb0-458a-9065-7abe5e55c0ee.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file": "21_interior.jpg"
   }
  ],
  "secs": 68.8,
- "ts": "2026-12-24T13:04:05-0500"
+ "ts": "2026-12-24T13:04:05-0500",
+ "metadata_sync": {
+  "synced_at": "2026-12-26",
+  "reason": "gallery.json disagreed with JPG files on disk after earlier frame drops/renumbering; metadata synced to disk, no image changes",
+  "previous_total": 21,
+  "dropped_from_metadata": [
+   "18_interior.jpg"
+  ]
+ }
 }
