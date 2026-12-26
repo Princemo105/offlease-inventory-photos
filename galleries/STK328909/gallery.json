@@ -1,268 +1,258 @@
 {
- "stock": "STK328909",
- "vin": "7SAYGDEE7NF328909",
- "source_dir": "/workspace/missing-photos/images/7SAYGDEE7NF328909",
- "total": 27,
- "exteriors": 6,
- "interiors_details": 21,
- "hero_basis": "published_hero_source",
- "order": [
-  {
-   "position": 1,
-   "file": "01_exterior_hero.jpg",
-   "cls": "exterior",
-   "source": "01.jpg",
-   "why": "vision:exterior_full",
-   "basis": "published_branded_hero"
-  },
-  {
-   "position": 2,
-   "file": "02_exterior.jpg",
-   "cls": "exterior",
-   "source": "03.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 3,
-   "file": "03_exterior.jpg",
-   "cls": "exterior",
-   "source": "04.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 4,
-   "file": "04_exterior.jpg",
-   "cls": "exterior",
-   "source": "05.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 5,
-   "file": "05_exterior.jpg",
-   "cls": "exterior",
-   "source": "06.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 6,
-   "file": "06_exterior.jpg",
-   "cls": "exterior",
-   "source": "19.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 7,
-   "file": "07_detail.jpg",
-   "cls": "detail",
-   "source": "02.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 8,
-   "file": "08_detail.jpg",
-   "cls": "detail",
-   "source": "07.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 9,
-   "file": "09_detail.jpg",
-   "cls": "detail",
-   "source": "08.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 10,
-   "file": "10_detail.jpg",
-   "cls": "detail",
-   "source": "09.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 11,
-   "file": "11_detail.jpg",
-   "cls": "detail",
-   "source": "10.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 12,
-   "file": "12_detail.jpg",
-   "cls": "detail",
-   "source": "11.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 13,
-   "file": "13_detail.jpg",
-   "cls": "detail",
-   "source": "12.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 14,
-   "file": "14_detail.jpg",
-   "cls": "detail",
-   "source": "13.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 15,
-   "file": "15_detail.jpg",
-   "cls": "detail",
-   "source": "14.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 16,
-   "file": "16_detail.jpg",
-   "cls": "detail",
-   "source": "16.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "17_detail.jpg"
-  },
-  {
-   "file": "17_detail.jpg",
-   "previous_file_before_p0": "22_detail.jpg",
-   "position": 17
-  },
-  {
-   "file": "18_interior.jpg",
-   "previous_file_before_p0": "23_interior.jpg",
-   "position": 18
-  },
-  {
-   "position": 19,
-   "file": "19_detail.jpg",
-   "cls": "detail",
-   "source": "24.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "24_detail.jpg"
-  },
-  {
-   "position": 20,
-   "file": "20_interior.jpg",
-   "cls": "interior",
-   "source": "25.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "25_interior.jpg"
-  },
-  {
-   "file": "21_interior.jpg",
-   "previous_file_before_p0": "26_interior.jpg",
-   "position": 21
-  },
-  {
-   "position": 22,
-   "file": "22_interior.jpg",
-   "cls": "interior",
-   "source": "27.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "27_interior.jpg"
-  },
-  {
-   "position": 23,
-   "file": "23_interior.jpg",
-   "cls": "interior",
-   "source": "28.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "28_interior.jpg"
-  },
-  {
-   "file": "24_detail.jpg",
-   "previous_file_before_p0": "29_detail.jpg",
-   "position": 24
-  },
-  {
-   "file": "25_detail.jpg",
-   "previous_file_before_p0": "30_detail.jpg",
-   "position": 25
-  },
-  {
-   "position": 26,
-   "file": "26_detail.jpg",
-   "cls": "detail",
-   "source": "31.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "31_detail.jpg"
-  },
-  {
-   "position": 27,
-   "file": "27_detail.jpg",
-   "cls": "detail",
-   "source": "32.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes",
-   "previous_file_before_p0": "32_detail.jpg"
+  "stock": "STK328909",
+  "vin": "7SAYGDEE7NF328909",
+  "staged_for": "quality_control_strict_signoff",
+  "published": false,
+  "source_gallery": "/workspace/offlease-photo-host/galleries/STK328909",
+  "retouch": "26flare strict showroom upgrade: interior/detail retouch + exterior cleanup (stickers, tape, paper, marker, water spots, outdoor reflections)",
+  "total": 21,
+  "exteriors": 4,
+  "interiors_details": 17,
+  "before_count": 27,
+  "frames_retouched": 18,
+  "exteriors_cleaned_26flare": 4,
+  "interiors_details_retouched": 18,
+  "frames_dropped_vision_qc": 5,
+  "order": [
+    {
+      "position": 1,
+      "file": "01_exterior_hero.jpg",
+      "cls": "exterior",
+      "source_live_file": "03_exterior.jpg",
+      "source": "04.jpg",
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "01_exterior_hero.jpg"
+    },
+    {
+      "position": 2,
+      "file": "02_exterior.jpg",
+      "cls": "exterior",
+      "source_live_file": "04_exterior.jpg",
+      "source": "05.jpg",
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "02_exterior.jpg"
+    },
+    {
+      "position": 3,
+      "file": "03_exterior.jpg",
+      "cls": "exterior",
+      "source_live_file": "05_exterior.jpg",
+      "source": "06.jpg",
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "03_exterior.jpg"
+    },
+    {
+      "position": 4,
+      "file": "04_exterior.jpg",
+      "cls": "exterior",
+      "source_live_file": "06_exterior.jpg",
+      "source": "19.jpg",
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "04_exterior.jpg"
+    },
+    {
+      "position": 5,
+      "file": "05_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "07_detail.jpg",
+      "source": "02.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "05_detail.jpg"
+    },
+    {
+      "position": 6,
+      "file": "06_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "08_detail.jpg",
+      "source": "07.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "06_detail.jpg"
+    },
+    {
+      "position": 7,
+      "file": "07_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "09_detail.jpg",
+      "source": "08.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "07_detail.jpg"
+    },
+    {
+      "position": 8,
+      "file": "08_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "11_detail.jpg",
+      "source": "10.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "08_detail.jpg"
+    },
+    {
+      "position": 9,
+      "file": "09_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "12_detail.jpg",
+      "source": "11.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "09_detail.jpg"
+    },
+    {
+      "position": 10,
+      "file": "10_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "13_detail.jpg",
+      "source": "12.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "10_detail.jpg"
+    },
+    {
+      "position": 11,
+      "file": "11_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "15_detail.jpg",
+      "source": "14.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "12_detail.jpg"
+    },
+    {
+      "position": 12,
+      "file": "12_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "16_detail.jpg",
+      "source": "16.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "13_detail.jpg"
+    },
+    {
+      "position": 13,
+      "file": "13_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "17_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "14_detail.jpg"
+    },
+    {
+      "position": 14,
+      "file": "14_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "19_detail.jpg",
+      "source": "24.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "15_detail.jpg"
+    },
+    {
+      "position": 15,
+      "file": "15_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "20_interior.jpg",
+      "source": "25.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "16_interior.jpg"
+    },
+    {
+      "position": 16,
+      "file": "16_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "21_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "17_interior.jpg"
+    },
+    {
+      "position": 17,
+      "file": "17_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "22_interior.jpg",
+      "source": "27.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "18_interior.jpg"
+    },
+    {
+      "position": 18,
+      "file": "18_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "23_interior.jpg",
+      "source": "28.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "19_interior.jpg"
+    },
+    {
+      "position": 19,
+      "file": "19_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "24_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "20_detail.jpg"
+    },
+    {
+      "position": 20,
+      "file": "20_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "25_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "21_detail.jpg"
+    },
+    {
+      "position": 21,
+      "file": "21_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "26_detail.jpg",
+      "source": "31.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "22_detail.jpg"
+    }
+  ],
+  "dropped": [
+    {
+      "file": "01_exterior_hero.jpg",
+      "kind": "exterior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Real passenger-side lower door/rocker damage/condition has been minimized or erased.; Vehicle condition fidelity not preserved from source image.",
+      "status": "dropped"
+    },
+    {
+      "file": "02_exterior.jpg",
+      "kind": "exterior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Real rear hatch dents/deformation were hidden or reduced in the retouched image.; Vehicle condition fidelity not preserved.",
+      "status": "dropped"
+    },
+    {
+      "file": "10_detail.jpg",
+      "kind": "detail",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Wheel center cap/logo altered/added.; Wheel rim curb rash damage was concealed/removed.",
+      "status": "dropped"
+    },
+    {
+      "file": "18_interior.jpg",
+      "kind": "interior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Screen/UI drift on center infotainment display versus source.; Pedal/footwell area altered: brake pedal added/changed and driver's shoe/foot removed.; Person/body presence remains visible at bottom center (leg/knee), which is not acceptable for showroom retouch.",
+      "status": "dropped"
+    },
+    {
+      "file": "27_detail.jpg",
+      "kind": "detail",
+      "reason": "bad_distortion geometry={'inliers': 16, 'median_disp_px': 1.4, 'scale': 24.563}",
+      "status": "dropped"
+    },
+    {
+      "file": "11_detail.jpg",
+      "kind": "detail",
+      "reason": "QC Batch 4 hard drop",
+      "status": "dropped",
+      "sha256": "5441672e65786f2a440a34b777ac3028db1d28253424d7358f63a77c1111f5f9"
+    }
+  ],
+  "ts": "2026-12-26T00:18:26-05:00",
+  "qc_batch4": {
+    "drops": [
+      "11_detail.jpg"
+    ],
+    "drop_sha256": {
+      "11_detail.jpg": "5441672e65786f2a440a34b777ac3028db1d28253424d7358f63a77c1111f5f9"
+    },
+    "before_count": 22,
+    "clean_total": 21,
+    "published": false
   }
- ],
- "secs": 84.5,
- "ts": "2026-12-24T14:28:32-0500",
- "removed": [
-  {
-   "source": null,
-   "source_path": null,
-   "kind": "p0_strict_hard_drop",
-   "reason": "major_damage_disassembled: trim removed exposing wiring and connectors",
-   "note": "Dropped 16_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
-  },
-  {
-   "source": null,
-   "source_path": null,
-   "kind": "p0_strict_hard_drop",
-   "reason": "underbody_filler: underbody on asphalt",
-   "note": "Dropped 18_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
-  },
-  {
-   "source": null,
-   "source_path": null,
-   "kind": "p0_strict_hard_drop",
-   "reason": "underbody_filler: underbody on asphalt",
-   "note": "Dropped 19_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
-  },
-  {
-   "source": null,
-   "source_path": null,
-   "kind": "p0_strict_hard_drop",
-   "reason": "underbody_filler: underbody on asphalt",
-   "note": "Dropped 20_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
-  },
-  {
-   "source": null,
-   "source_path": null,
-   "kind": "p0_strict_hard_drop",
-   "reason": "dent_ding_scrape: scratch marks on lower panel",
-   "note": "Dropped 21_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
-  }
- ],
- "p0_hard_drop": {
-  "applied": "2026-12-25T21:22:23-05:00",
-  "dropped_files": [
-   "16_interior.jpg",
-   "18_detail.jpg",
-   "19_interior.jpg",
-   "20_interior.jpg",
-   "21_detail.jpg"
-  ]
- }
 }
