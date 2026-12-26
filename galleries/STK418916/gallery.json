@@ -1,301 +1,341 @@
 {
  "stock": "STK418916",
- "vin": "5YJ3E1EA0PF418916",
- "source_dir": "/workspace/missing-photos/images/5YJ3E1EA0PF418916",
- "total": 36,
- "exteriors": 5,
- "interiors_details": 30,
- "hero_basis": "published_hero_source",
- "order": [
+ "source_origin": "phase1_staged_sources",
+ "source_count": 30,
+ "staged_count": 26,
+ "exteriors": 2,
+ "interiors": 9,
+ "details": 15,
+ "removed": [
   {
-   "position": 1,
-   "file": "01_exterior_hero.jpg",
-   "cls": "exterior",
-   "source": "01.jpg",
-   "why": "vision:exterior_full",
-   "basis": "published_branded_hero"
-  },
-  {
-   "position": 2,
-   "file": "02_exterior.jpg",
-   "cls": "exterior",
-   "source": "03.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 3,
-   "file": "03_exterior.jpg",
-   "cls": "exterior",
-   "source": "05.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 4,
-   "file": "04_exterior.jpg",
-   "cls": "exterior",
-   "source": "06.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 5,
-   "file": "05_exterior.jpg",
-   "cls": "exterior",
-   "source": "14.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 6,
-   "file": "06_exterior.jpg",
-   "cls": "exterior",
-   "source": "16.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
-  },
-  {
-   "position": 7,
-   "file": "07_detail.jpg",
-   "cls": "detail",
-   "source": "02.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 8,
-   "file": "08_detail.jpg",
-   "cls": "detail",
-   "source": "04.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 9,
-   "file": "09_detail.jpg",
-   "cls": "detail",
-   "source": "07.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 10,
-   "file": "10_detail.jpg",
-   "cls": "detail",
-   "source": "08.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 11,
-   "file": "11_detail.jpg",
-   "cls": "detail",
-   "source": "09.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 12,
-   "file": "12_detail.jpg",
-   "cls": "detail",
-   "source": "10.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 13,
-   "file": "13_detail.jpg",
-   "cls": "detail",
-   "source": "11.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 14,
-   "file": "14_detail.jpg",
-   "cls": "detail",
-   "source": "12.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 15,
-   "file": "15_detail.jpg",
-   "cls": "detail",
-   "source": "13.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 16,
-   "file": "16_detail.jpg",
-   "cls": "detail",
-   "source": "15.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 17,
-   "file": "17_detail.jpg",
-   "cls": "detail",
-   "source": "17.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 18,
-   "file": "18_detail.jpg",
-   "cls": "detail",
-   "source": "18.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 19,
-   "file": "19_detail.jpg",
-   "cls": "detail",
-   "source": "19.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 20,
-   "file": "20_detail.jpg",
-   "cls": "detail",
-   "source": "20.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 21,
-   "file": "21_interior.jpg",
-   "cls": "interior",
-   "source": "21.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 22,
-   "file": "22_detail.jpg",
-   "cls": "detail",
-   "source": "22.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 23,
-   "file": "23_interior.jpg",
-   "cls": "interior",
-   "source": "23.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 24,
-   "file": "24_detail.jpg",
-   "cls": "detail",
-   "source": "24.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 25,
-   "file": "25_interior.jpg",
-   "cls": "interior",
-   "source": "25.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 26,
-   "file": "26_interior.jpg",
-   "cls": "interior",
-   "source": "26.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 27,
-   "file": "27_interior.jpg",
-   "cls": "interior",
-   "source": "27.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 28,
-   "file": "28_interior.jpg",
-   "cls": "interior",
-   "source": "28.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 29,
-   "file": "29_interior.jpg",
-   "cls": "interior",
-   "source": "29.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 30,
-   "file": "30_detail.jpg",
-   "cls": "detail",
-   "source": "30.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 31,
-   "file": "31_detail.jpg",
-   "cls": "detail",
-   "source": "31.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 32,
-   "file": "32_detail.jpg",
-   "cls": "detail",
    "source": "32.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/32.jpg",
+   "kind": "listed_drop",
+   "reason": "orange_auction_tag",
+   "note": "Auction or inventory label with vehicle details and QR code"
   },
   {
-   "position": 33,
-   "file": "33_detail.jpg",
-   "cls": "detail",
-   "source": "33.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "source": "01.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/01.jpg",
+   "kind": "qc_signoff_drop",
+   "reason": "windshield_sticker_patch_artifact",
+   "note": "Dropped 02_exterior.jpg per Quality Control sign-off (ask-avgrsm)"
   },
   {
-   "position": 34,
-   "file": "34_interior.jpg",
-   "cls": "interior",
-   "source": "34.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "source": "05.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/05.jpg",
+   "kind": "qc_signoff_drop",
+   "reason": "windshield_sticker_patch_artifact",
+   "note": "Dropped 03_exterior.jpg per Quality Control sign-off (ask-avgrsm)"
   },
   {
-   "position": 35,
-   "file": "35_interior.jpg",
-   "cls": "interior",
-   "source": "35.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 36,
-   "file": "36_detail.jpg",
-   "cls": "detail",
-   "source": "36.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "source": "16.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/16.jpg",
+   "kind": "qc_signoff_drop",
+   "reason": "windshield_sticker_patch_artifact",
+   "note": "Dropped 05_exterior.jpg per Quality Control sign-off (ask-avgrsm)"
   }
  ],
- "secs": 83.2,
- "ts": "2026-12-24T14:03:34-0500"
+ "removed_counts": {
+  "promo": 0,
+  "ruler": 0,
+  "auction_tag": 0,
+  "damage": 0,
+  "duplicate": 0,
+  "listed_drop": 1,
+  "blank": 0,
+  "qc_signoff_drop": 3
+ },
+ "restored_minor_dent": 0,
+ "phase": "phase1",
+ "qc7": true,
+ "files": [
+  {
+   "file": "01_exterior_hero.jpg",
+   "source": "14.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/14.jpg",
+   "cls": "exterior",
+   "why": "vision:exterior_full",
+   "basis": "carvana_studio_composite_retouched",
+   "contacts": 3,
+   "restored_minor_dent": false,
+   "note": "Front 3/4 view of the car in a garage"
+  },
+  {
+   "file": "02_exterior.jpg",
+   "source": "06.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/06.jpg",
+   "cls": "exterior",
+   "why": "vision:exterior_full",
+   "basis": "carvana_studio_composite_retouched",
+   "contacts": 2,
+   "restored_minor_dent": false,
+   "note": "Rear 3/4 view of the car inside a garage"
+  },
+  {
+   "file": "03_detail.jpg",
+   "source": "02.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/02.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of a car wheel and tire"
+  },
+  {
+   "file": "04_detail.jpg",
+   "source": "04.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/04.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of a car wheel and tire"
+  },
+  {
+   "file": "05_detail.jpg",
+   "source": "10.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/10.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of interior trim with wood and metal accents"
+  },
+  {
+   "file": "06_detail.jpg",
+   "source": "13.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/13.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of a car wheel and tire"
+  },
+  {
+   "file": "07_detail.jpg",
+   "source": "15.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/15.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of a car wheel and tire"
+  },
+  {
+   "file": "08_detail.jpg",
+   "source": "17.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/17.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of the car's sunroof and roof area with water droplets"
+  },
+  {
+   "file": "09_detail.jpg",
+   "source": "18.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/18.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up view of the car's underbody"
+  },
+  {
+   "file": "10_detail.jpg",
+   "source": "19.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/19.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Undercarriage view showing protective panel and suspension components"
+  },
+  {
+   "file": "11_detail.jpg",
+   "source": "20.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/20.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Undercarriage view showing the bottom panel and tires"
+  },
+  {
+   "file": "12_interior.jpg",
+   "source": "21.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/21.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "View of the car's underbody and tires from ground level"
+  },
+  {
+   "file": "13_detail.jpg",
+   "source": "22.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/22.jpg",
+   "cls": "detail",
+   "why": "vision:document_label_or_screen",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of a screen showing vehicle details including model, mileage, VIN, and features."
+  },
+  {
+   "file": "14_interior.jpg",
+   "source": "23.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/23.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Steering wheel and center touchscreen visible inside the cabin"
+  },
+  {
+   "file": "15_detail.jpg",
+   "source": "24.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/24.jpg",
+   "cls": "detail",
+   "why": "vision:document_label_or_screen",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Infotainment screen showing navigation map and vehicle status"
+  },
+  {
+   "file": "16_interior.jpg",
+   "source": "25.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/25.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Steering wheel and part of dashboard with touchscreen visible"
+  },
+  {
+   "file": "17_interior.jpg",
+   "source": "26.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/26.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Front cabin view showing seats, steering wheel, and dashboard"
+  },
+  {
+   "file": "18_interior.jpg",
+   "source": "27.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/27.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "View of the car's interior showing the rearview mirror and dashboard screen"
+  },
+  {
+   "file": "19_interior.jpg",
+   "source": "28.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/28.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Back seat area with leather upholstery and seat belts visible"
+  },
+  {
+   "file": "20_interior.jpg",
+   "source": "29.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/29.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "open trunk cargo area"
+  },
+  {
+   "file": "21_detail.jpg",
+   "source": "30.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/30.jpg",
+   "cls": "detail",
+   "why": "vision:document_label_or_screen",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Vehicle manufacturing label with VIN and tire pressure information"
+  },
+  {
+   "file": "22_detail.jpg",
+   "source": "31.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/31.jpg",
+   "cls": "detail",
+   "why": "vision:document_label_or_screen",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Vehicle emission control information label"
+  },
+  {
+   "file": "23_detail.jpg",
+   "source": "33.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/33.jpg",
+   "cls": "detail",
+   "why": "vision:document_label_or_screen",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Plastic bag with handwritten note about car model and color"
+  },
+  {
+   "file": "24_interior.jpg",
+   "source": "34.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/34.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "front trunk (frunk) cargo area"
+  },
+  {
+   "file": "25_interior.jpg",
+   "source": "35.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/35.jpg",
+   "cls": "interior",
+   "why": "interior",
+   "basis": "retouch_v2_branded_interior",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Front passenger seat and dashboard interior view"
+  },
+  {
+   "file": "26_detail.jpg",
+   "source": "36.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/36.jpg",
+   "cls": "detail",
+   "why": "vision:detail_closeup",
+   "basis": "retouch_v2_branded_detail",
+   "contacts": null,
+   "restored_minor_dent": false,
+   "note": "Close-up of a car wheel and tire"
+  }
+ ],
+ "ts": "2026-12-25T17:42:44-0500"
 }
