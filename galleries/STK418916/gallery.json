@@ -2,10 +2,10 @@
  "stock": "STK418916",
  "source_origin": "phase1_staged_sources",
  "source_count": 30,
- "staged_count": 26,
+ "staged_count": 25,
  "exteriors": 2,
  "interiors": 9,
- "details": 15,
+ "details": 14,
  "removed": [
   {
    "source": "32.jpg",
@@ -34,6 +34,13 @@
    "kind": "qc_signoff_drop",
    "reason": "windshield_sticker_patch_artifact",
    "note": "Dropped 05_exterior.jpg per Quality Control sign-off (ask-avgrsm)"
+  },
+  {
+   "source": "33.jpg",
+   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/33.jpg",
+   "kind": "qc_signoff_drop",
+   "reason": "handwritten_note_bag",
+   "note": "Dropped 23_detail.jpg (plastic bag with handwritten note) per Quality Control P0 fix (ask-c4xwzg)"
   }
  ],
  "removed_counts": {
@@ -44,7 +51,7 @@
   "duplicate": 0,
   "listed_drop": 1,
   "blank": 0,
-  "qc_signoff_drop": 3
+  "qc_signoff_drop": 4
  },
  "restored_minor_dent": 0,
  "phase": "phase1",
@@ -293,18 +300,7 @@
    "note": "Vehicle emission control information label"
   },
   {
-   "file": "23_detail.jpg",
-   "source": "33.jpg",
-   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/33.jpg",
-   "cls": "detail",
-   "why": "vision:document_label_or_screen",
-   "basis": "retouch_v2_branded_detail",
-   "contacts": null,
-   "restored_minor_dent": false,
-   "note": "Plastic bag with handwritten note about car model and color"
-  },
-  {
-   "file": "24_interior.jpg",
+   "file": "23_interior.jpg",
    "source": "34.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/34.jpg",
    "cls": "interior",
@@ -315,7 +311,7 @@
    "note": "front trunk (frunk) cargo area"
   },
   {
-   "file": "25_interior.jpg",
+   "file": "24_interior.jpg",
    "source": "35.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/35.jpg",
    "cls": "interior",
@@ -326,7 +322,7 @@
    "note": "Front passenger seat and dashboard interior view"
   },
   {
-   "file": "26_detail.jpg",
+   "file": "25_detail.jpg",
    "source": "36.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/36.jpg",
    "cls": "detail",
