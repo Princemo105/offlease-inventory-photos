@@ -3,7 +3,7 @@
  "vin": "3VWGM7BU9PM055269",
  "source_dir": "/workspace/missing-photos/images/3VWGM7BU9PM055269",
  "total": 19,
- "exteriors": 5,
+ "exteriors": 6,
  "interiors_details": 13,
  "hero_basis": "published_hero_source",
  "order": [
@@ -152,14 +152,34 @@
    "basis": "original_bytes"
   },
   {
-   "position": 19,
-   "file": "19_interior.jpg",
-   "cls": "interior",
-   "source": "19_20260818234616-71463215-848a-42dc-b4bb-6f43b777a8b3.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "file": "19_detail.jpg",
+   "previous_file_before_p0": "21_detail.jpg",
+   "position": 19
   }
  ],
  "secs": 75.8,
- "ts": "2026-12-24T14:00:23-0500"
+ "ts": "2026-12-24T14:00:23-0500",
+ "removed": [
+  {
+   "source": "19_20260818234616-71463215-848a-42dc-b4bb-6f43b777a8b3.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody shot, not studio",
+   "note": "Dropped 19_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "dent_ding_scrape: scratches and dirt on rear bumper; asphalt",
+   "note": "Dropped 20_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:21-05:00",
+  "dropped_files": [
+   "19_interior.jpg",
+   "20_detail.jpg"
+  ]
+ }
 }

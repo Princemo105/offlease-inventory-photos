@@ -2,9 +2,9 @@
  "stock": "STK298252",
  "vin": "5YJXCBE2XLF298252",
  "source_dir": "/workspace/missing-photos/images/5YJXCBE2XLF298252",
- "total": 28,
- "exteriors": 7,
- "interiors_details": 20,
+ "total": 27,
+ "exteriors": 8,
+ "interiors_details": 19,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -222,16 +222,23 @@
    "source": "27_20261207185309-9de56c1d-c6b9-4e07-8beb-5074f74f97ec.jpg",
    "why": "vision:detail_closeup",
    "basis": "original_bytes"
-  },
-  {
-   "position": 28,
-   "file": "28_detail.jpg",
-   "cls": "detail",
-   "source": "28_20261208204413-a06fefba-95d1-44d3-a5fa-5d87aea0d109.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
   }
  ],
  "secs": 100.8,
- "ts": "2026-12-24T14:27:04-0500"
+ "ts": "2026-12-24T14:27:04-0500",
+ "removed": [
+  {
+   "source": "28_20261208204413-a06fefba-95d1-44d3-a5fa-5d87aea0d109.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody",
+   "note": "Dropped 28_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:23-05:00",
+  "dropped_files": [
+   "28_detail.jpg"
+  ]
+ }
 }

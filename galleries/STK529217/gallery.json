@@ -2,9 +2,9 @@
  "stock": "STK529217",
  "vin": "2C3CDXHG8PH529217",
  "source_dir": "/workspace/manheim-photos/2C3CDXHG8PH529217",
- "total": 30,
- "exteriors": 8,
- "interiors_details": 21,
+ "total": 27,
+ "exteriors": 7,
+ "interiors_details": 20,
  "hero_basis": "published_branded_hero_prepended",
  "order": [
   {
@@ -64,20 +64,12 @@
    "basis": "studio_composite"
   },
   {
-   "position": 8,
-   "file": "08_exterior.jpg",
-   "cls": "exterior",
-   "source": "07_EXT.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
+   "file": "08_detail.jpg",
+   "position": 8
   },
   {
-   "position": 9,
-   "file": "09_exterior.jpg",
-   "cls": "exterior",
-   "source": "08_EXT.jpg",
-   "why": "vision:exterior_full",
-   "basis": "studio_composite"
+   "file": "09_detail.jpg",
+   "position": 9
   },
   {
    "position": 10,
@@ -96,20 +88,12 @@
    "basis": "original_bytes"
   },
   {
-   "position": 12,
-   "file": "12_detail.jpg",
-   "cls": "detail",
-   "source": "11_EXT.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "file": "12_interior.jpg",
+   "position": 12
   },
   {
-   "position": 13,
-   "file": "13_detail.jpg",
-   "cls": "detail",
-   "source": "12_EXT.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "file": "13_interior.jpg",
+   "position": 13
   },
   {
    "position": 14,
@@ -160,12 +144,8 @@
    "basis": "original_bytes"
   },
   {
-   "position": 20,
-   "file": "20_interior.jpg",
-   "cls": "interior",
-   "source": "19_INT.jpg",
-   "why": "source_tag_INT",
-   "basis": "original_bytes"
+   "file": "20_detail.jpg",
+   "position": 20
   },
   {
    "position": 21,
@@ -176,12 +156,8 @@
    "basis": "original_bytes"
   },
   {
-   "position": 22,
-   "file": "22_detail.jpg",
-   "cls": "detail",
-   "source": "21_MISC.jpg",
-   "why": "source_tag_MISC",
-   "basis": "original_bytes"
+   "file": "22_interior.jpg",
+   "position": 22
   },
   {
    "position": 23,
@@ -192,20 +168,12 @@
    "basis": "original_bytes"
   },
   {
-   "position": 24,
-   "file": "24_interior.jpg",
-   "cls": "interior",
-   "source": "23_INT.jpg",
-   "why": "source_tag_INT",
-   "basis": "original_bytes"
+   "file": "24_detail.jpg",
+   "position": 24
   },
   {
-   "position": 25,
-   "file": "25_detail.jpg",
-   "cls": "detail",
-   "source": "24_MISC.jpg",
-   "why": "source_tag_MISC",
-   "basis": "original_bytes"
+   "file": "25_interior.jpg",
+   "position": 25
   },
   {
    "position": 26,
@@ -222,32 +190,23 @@
    "source": "26_MISC.jpg",
    "why": "source_tag_MISC",
    "basis": "original_bytes"
-  },
-  {
-   "position": 28,
-   "file": "28_detail.jpg",
-   "cls": "detail",
-   "source": "27_MISC.jpg",
-   "why": "source_tag_MISC",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 29,
-   "file": "29_detail.jpg",
-   "cls": "detail",
-   "source": "28_MISC.jpg",
-   "why": "source_tag_MISC",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 30,
-   "file": "30_detail.jpg",
-   "cls": "detail",
-   "source": "29_MISC.jpg",
-   "why": "source_tag_MISC",
-   "basis": "original_bytes"
   }
  ],
  "secs": 126.9,
- "ts": "2026-12-24T13:57:57-0500"
+ "ts": "2026-12-24T13:57:57-0500",
+ "removed": [
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody",
+   "note": "Dropped 28_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:24-05:00",
+  "dropped_files": [
+   "28_interior.jpg"
+  ]
+ }
 }

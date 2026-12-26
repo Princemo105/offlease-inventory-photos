@@ -2,9 +2,9 @@
  "stock": "STK746819",
  "vin": "7SAYGDED1TA746819",
  "source_dir": "/workspace/manheim-photos/7SAYGDED1TA746819",
- "total": 20,
- "exteriors": 6,
- "interiors_details": 13,
+ "total": 19,
+ "exteriors": 7,
+ "interiors_details": 12,
  "hero_basis": "published_branded_hero_prepended",
  "order": [
   {
@@ -158,16 +158,23 @@
    "source": "18_MISC.jpg",
    "why": "source_tag_MISC",
    "basis": "original_bytes"
-  },
-  {
-   "position": 20,
-   "file": "20_detail.jpg",
-   "cls": "detail",
-   "source": "19_MISC.jpg",
-   "why": "source_tag_MISC",
-   "basis": "original_bytes"
   }
  ],
  "secs": 85.8,
- "ts": "2026-12-24T14:48:30-0500"
+ "ts": "2026-12-24T14:48:30-0500",
+ "removed": [
+  {
+   "source": "19_MISC.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: dirty underbody",
+   "note": "Dropped 20_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:25-05:00",
+  "dropped_files": [
+   "20_detail.jpg"
+  ]
+ }
 }

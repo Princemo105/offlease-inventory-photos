@@ -2,9 +2,9 @@
  "stock": "STK100964A",
  "vin": "5YJXCDE29JF100964",
  "source_dir": "/workspace/missing-photos/images/5YJXCDE29JF100964",
- "total": 27,
- "exteriors": 7,
- "interiors_details": 19,
+ "total": 25,
+ "exteriors": 8,
+ "interiors_details": 17,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -192,38 +192,30 @@
    "basis": "original_bytes"
   },
   {
-   "position": 24,
-   "file": "24_detail.jpg",
-   "cls": "detail",
-   "source": "24_20261207155931-c325f813-1735-4853-a28f-f7035f790a1b.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "file": "24_interior.jpg",
+   "position": 24
   },
   {
-   "position": 25,
    "file": "25_interior.jpg",
-   "cls": "interior",
-   "source": "25_20261207155931-6d3d2576-a66f-4ede-8f88-7b5604600257.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 26,
-   "file": "26_detail.jpg",
-   "cls": "detail",
-   "source": "26_20261207155931-4e306a0e-95eb-48c5-be08-9e0091faa9dd.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 27,
-   "file": "27_interior.jpg",
-   "cls": "interior",
-   "source": "27_20261207151600-8416b2be-774d-4b1c-bef5-eff1787b83ec.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "previous_file_before_p0": "26_interior.jpg",
+   "position": 25
   }
  ],
  "secs": 108.4,
- "ts": "2026-12-24T14:02:11-0500"
+ "ts": "2026-12-24T14:02:11-0500",
+ "removed": [
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: shop floor under frunk",
+   "note": "Dropped 25_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:21-05:00",
+  "dropped_files": [
+   "25_detail.jpg"
+  ]
+ }
 }

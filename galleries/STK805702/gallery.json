@@ -2,9 +2,9 @@
  "stock": "STK805702",
  "vin": "JF1VA1B64G9805702",
  "source_dir": "/workspace/missing-photos/images/JF1VA1B64G9805702",
- "total": 13,
- "exteriors": 6,
- "interiors_details": 6,
+ "total": 12,
+ "exteriors": 7,
+ "interiors_details": 5,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -102,16 +102,23 @@
    "source": "12_20261128182250-4082cef4-7779-45fc-a129-c2cb611047df.jpg",
    "why": "vision:detail_closeup",
    "basis": "original_bytes"
-  },
-  {
-   "position": 13,
-   "file": "13_interior.jpg",
-   "cls": "interior",
-   "source": "13_20261128182249-2405bdc2-a119-427c-abb3-5e29e575404f.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
   }
  ],
  "secs": 106.9,
- "ts": "2026-12-24T13:10:38-0500"
+ "ts": "2026-12-24T13:10:38-0500",
+ "removed": [
+  {
+   "source": "13_20261128182249-2405bdc2-a119-427c-abb3-5e29e575404f.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody (gallery has no cabin interior shots)",
+   "note": "Dropped 13_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:25-05:00",
+  "dropped_files": [
+   "13_interior.jpg"
+  ]
+ }
 }

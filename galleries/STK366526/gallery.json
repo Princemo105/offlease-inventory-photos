@@ -2,9 +2,9 @@
  "stock": "STK366526",
  "vin": "3VVSX7B27PM366526",
  "source_dir": "/workspace/missing-photos/images/3VVSX7B27PM366526",
- "total": 18,
- "exteriors": 5,
- "interiors_details": 12,
+ "total": 21,
+ "exteriors": 6,
+ "interiors_details": 15,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -144,14 +144,49 @@
    "basis": "original_bytes"
   },
   {
-   "position": 18,
-   "file": "18_interior.jpg",
-   "cls": "interior",
-   "source": "18_20261202204036-95ba1c43-ca80-4d60-a00c-49d17f84352d.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "file": "18_detail.jpg",
+   "previous_file_before_p0": "19_detail.jpg",
+   "position": 18
+  },
+  {
+   "file": "19_detail.jpg",
+   "previous_file_before_p0": "20_detail.jpg",
+   "position": 19
+  },
+  {
+   "file": "20_detail.jpg",
+   "previous_file_before_p0": "21_detail.jpg",
+   "position": 20
+  },
+  {
+   "file": "21_detail.jpg",
+   "previous_file_before_p0": "22_detail.jpg",
+   "position": 21
   }
  ],
  "secs": 93.1,
- "ts": "2026-12-24T13:40:21-0500"
+ "ts": "2026-12-24T13:40:21-0500",
+ "removed": [
+  {
+   "source": "18_20261202204036-95ba1c43-ca80-4d60-a00c-49d17f84352d.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody",
+   "note": "Dropped 18_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "dent_ding_scrape: dent/ding low on door with scuff marks",
+   "note": "Dropped 23_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:23-05:00",
+  "dropped_files": [
+   "18_interior.jpg",
+   "23_detail.jpg"
+  ]
+ }
 }

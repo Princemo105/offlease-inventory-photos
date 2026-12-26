@@ -2,9 +2,9 @@
  "stock": "STK085523",
  "vin": "KNDCR3LE3P5085523",
  "source_dir": "/workspace/missing-photos/images/KNDCR3LE3P5085523",
- "total": 30,
- "exteriors": 5,
- "interiors_details": 24,
+ "total": 24,
+ "exteriors": 6,
+ "interiors_details": 18,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -104,150 +104,133 @@
    "basis": "original_bytes"
   },
   {
-   "position": 13,
    "file": "13_detail.jpg",
-   "cls": "detail",
-   "source": "13.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "previous_file_before_p0": "17_detail.jpg",
+   "position": 13
   },
   {
-   "position": 14,
    "file": "14_interior.jpg",
-   "cls": "interior",
-   "source": "14.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "previous_file_before_p0": "18_interior.jpg",
+   "position": 14
   },
   {
    "position": 15,
    "file": "15_interior.jpg",
    "cls": "interior",
-   "source": "15.jpg",
+   "source": "19.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "19_interior.jpg"
   },
   {
    "position": 16,
-   "file": "16_detail.jpg",
-   "cls": "detail",
-   "source": "16.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "file": "16_interior.jpg",
+   "cls": "interior",
+   "source": "20.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes",
+   "previous_file_before_p0": "20_interior.jpg"
   },
   {
    "position": 17,
    "file": "17_interior.jpg",
    "cls": "interior",
-   "source": "17.jpg",
+   "source": "21.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "21_interior.jpg"
   },
   {
    "position": 18,
-   "file": "18_detail.jpg",
-   "cls": "detail",
-   "source": "18.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "file": "18_interior.jpg",
+   "cls": "interior",
+   "source": "22.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes",
+   "previous_file_before_p0": "22_interior.jpg"
   },
   {
    "position": 19,
    "file": "19_interior.jpg",
    "cls": "interior",
-   "source": "19.jpg",
+   "source": "23.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "23_interior.jpg"
   },
   {
-   "position": 20,
-   "file": "20_interior.jpg",
-   "cls": "interior",
-   "source": "20.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "file": "20_detail.jpg",
+   "previous_file_before_p0": "24_detail.jpg",
+   "position": 20
   },
   {
    "position": 21,
-   "file": "21_interior.jpg",
-   "cls": "interior",
-   "source": "21.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "file": "21_detail.jpg",
+   "cls": "detail",
+   "source": "25.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes",
+   "previous_file_before_p0": "25_detail.jpg"
   },
   {
-   "position": 22,
    "file": "22_interior.jpg",
-   "cls": "interior",
-   "source": "22.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "previous_file_before_p0": "26_interior.jpg",
+   "position": 22
   },
   {
-   "position": 23,
    "file": "23_interior.jpg",
-   "cls": "interior",
-   "source": "23.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "previous_file_before_p0": "27_interior.jpg",
+   "position": 23
   },
   {
    "position": 24,
    "file": "24_interior.jpg",
    "cls": "interior",
-   "source": "24.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 25,
-   "file": "25_detail.jpg",
-   "cls": "detail",
-   "source": "25.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 26,
-   "file": "26_detail.jpg",
-   "cls": "detail",
-   "source": "26.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 27,
-   "file": "27_detail.jpg",
-   "cls": "detail",
-   "source": "27.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 28,
-   "file": "28_interior.jpg",
-   "cls": "interior",
    "source": "28.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 29,
-   "file": "29_interior.jpg",
-   "cls": "interior",
-   "source": "29.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 30,
-   "file": "30_interior.jpg",
-   "cls": "interior",
-   "source": "30.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "28_interior.jpg"
   }
  ],
  "secs": 66.3,
- "ts": "2026-12-24T13:32:27-0500"
+ "ts": "2026-12-24T13:32:27-0500",
+ "removed": [
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over lot",
+   "note": "Dropped 13_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": "14.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over lot",
+   "note": "Dropped 14_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over lot",
+   "note": "Dropped 15_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": null,
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over lot",
+   "note": "Dropped 16_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:21-05:00",
+  "dropped_files": [
+   "13_interior.jpg",
+   "14_interior.jpg",
+   "15_detail.jpg",
+   "16_interior.jpg"
+  ]
+ }
 }

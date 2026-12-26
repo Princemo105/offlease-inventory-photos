@@ -2,9 +2,9 @@
  "stock": "STK009722",
  "vin": "5J6RW1H84JL009722",
  "source_dir": "/workspace/missing-photos/images/5J6RW1H84JL009722",
- "total": 33,
- "exteriors": 4,
- "interiors_details": 28,
+ "total": 28,
+ "exteriors": 5,
+ "interiors_details": 23,
  "hero_basis": "published_hero_source",
  "order": [
   {
@@ -139,139 +139,146 @@
    "position": 17,
    "file": "17_detail.jpg",
    "cls": "detail",
-   "source": "17.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "source": "21.jpg",
+   "why": "vision:document_label_or_screen",
+   "basis": "original_bytes",
+   "previous_file_before_p0": "21_detail.jpg"
   },
   {
    "position": 18,
    "file": "18_interior.jpg",
    "cls": "interior",
-   "source": "18.jpg",
+   "source": "22.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "22_interior.jpg"
   },
   {
    "position": 19,
-   "file": "19_detail.jpg",
-   "cls": "detail",
-   "source": "19.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "file": "19_interior.jpg",
+   "cls": "interior",
+   "source": "23.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes",
+   "previous_file_before_p0": "23_interior.jpg"
   },
   {
    "position": 20,
    "file": "20_interior.jpg",
    "cls": "interior",
-   "source": "20.jpg",
+   "source": "24.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "24_interior.jpg"
   },
   {
    "position": 21,
-   "file": "21_detail.jpg",
-   "cls": "detail",
-   "source": "21.jpg",
-   "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "file": "21_interior.jpg",
+   "cls": "interior",
+   "source": "25.jpg",
+   "why": "vision:interior",
+   "basis": "original_bytes",
+   "previous_file_before_p0": "25_interior.jpg"
   },
   {
    "position": 22,
    "file": "22_interior.jpg",
    "cls": "interior",
-   "source": "22.jpg",
+   "source": "26.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "26_interior.jpg"
   },
   {
    "position": 23,
    "file": "23_interior.jpg",
    "cls": "interior",
-   "source": "23.jpg",
+   "source": "27.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "27_interior.jpg"
   },
   {
    "position": 24,
-   "file": "24_interior.jpg",
-   "cls": "interior",
-   "source": "24.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 25,
-   "file": "25_interior.jpg",
-   "cls": "interior",
-   "source": "25.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 26,
-   "file": "26_interior.jpg",
-   "cls": "interior",
-   "source": "26.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 27,
-   "file": "27_interior.jpg",
-   "cls": "interior",
-   "source": "27.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 28,
-   "file": "28_detail.jpg",
+   "file": "24_detail.jpg",
    "cls": "detail",
    "source": "28.jpg",
    "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "28_detail.jpg"
   },
   {
-   "position": 29,
-   "file": "29_detail.jpg",
+   "position": 25,
+   "file": "25_detail.jpg",
    "cls": "detail",
    "source": "29.jpg",
    "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "29_detail.jpg"
   },
   {
-   "position": 30,
-   "file": "30_detail.jpg",
+   "position": 26,
+   "file": "26_detail.jpg",
    "cls": "detail",
    "source": "30.jpg",
    "why": "vision:document_label_or_screen",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "30_detail.jpg"
   },
   {
-   "position": 31,
-   "file": "31_detail.jpg",
-   "cls": "detail",
-   "source": "31.jpg",
-   "why": "vision:detail_closeup",
-   "basis": "original_bytes"
+   "file": "27_interior.jpg",
+   "previous_file_before_p0": "31_interior.jpg",
+   "position": 27
   },
   {
-   "position": 32,
-   "file": "32_interior.jpg",
+   "position": 28,
+   "file": "28_interior.jpg",
    "cls": "interior",
    "source": "32.jpg",
    "why": "vision:interior",
-   "basis": "original_bytes"
-  },
-  {
-   "position": 33,
-   "file": "33_interior.jpg",
-   "cls": "interior",
-   "source": "33.jpg",
-   "why": "vision:interior",
-   "basis": "original_bytes"
+   "basis": "original_bytes",
+   "previous_file_before_p0": "32_interior.jpg"
   }
  ],
  "secs": 67.0,
- "ts": "2026-12-24T13:08:52-0500"
+ "ts": "2026-12-24T13:08:52-0500",
+ "removed": [
+  {
+   "source": "17.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over gravel",
+   "note": "Dropped 17_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": "18.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over gravel",
+   "note": "Dropped 18_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": "19.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody, person in background",
+   "note": "Dropped 19_detail.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  },
+  {
+   "source": "20.jpg",
+   "source_path": null,
+   "kind": "p0_strict_hard_drop",
+   "reason": "underbody_filler: underbody over gravel",
+   "note": "Dropped 20_interior.jpg in P0 strict hard-drop pulls (QC 104-vehicle strict live re-audit, Dec 25 2026)"
+  }
+ ],
+ "p0_hard_drop": {
+  "applied": "2026-12-25T21:22:21-05:00",
+  "dropped_files": [
+   "17_detail.jpg",
+   "18_interior.jpg",
+   "19_detail.jpg",
+   "20_interior.jpg"
+  ]
+ }
 }
