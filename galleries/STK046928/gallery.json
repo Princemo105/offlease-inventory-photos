@@ -1,0 +1,277 @@
+{
+  "stock": "STK046928",
+  "vin": null,
+  "staged_for": "quality_control_strict_signoff",
+  "published": false,
+  "source_gallery": "/workspace/offlease-photo-host/galleries/STK046928",
+  "retouch": "26flare strict showroom interior/detail upgrade",
+  "total": 22,
+  "exteriors": 4,
+  "interiors_details": 18,
+  "before_count": 30,
+  "frames_retouched": 18,
+  "frames_dropped_vision_qc": 8,
+  "order": [
+    {
+      "position": 1,
+      "file": "01_exterior_hero.jpg",
+      "cls": "exterior",
+      "source_live_file": "01_exterior_hero.jpg",
+      "source": null,
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "01_exterior_hero.jpg"
+    },
+    {
+      "position": 2,
+      "file": "02_exterior.jpg",
+      "cls": "exterior",
+      "source_live_file": "02_exterior.jpg",
+      "source": null,
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "02_exterior.jpg"
+    },
+    {
+      "position": 3,
+      "file": "03_exterior.jpg",
+      "cls": "exterior",
+      "source_live_file": "03_exterior.jpg",
+      "source": null,
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "03_exterior.jpg"
+    },
+    {
+      "position": 4,
+      "file": "04_exterior.jpg",
+      "cls": "exterior",
+      "source_live_file": "04_exterior.jpg",
+      "source": null,
+      "treatment": "26flare_exterior_cleanup",
+      "previous_staged_file": "04_exterior.jpg"
+    },
+    {
+      "position": 5,
+      "file": "05_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "06_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "05_interior.jpg"
+    },
+    {
+      "position": 6,
+      "file": "06_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "08_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "06_detail.jpg"
+    },
+    {
+      "position": 7,
+      "file": "07_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "09_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "07_interior.jpg"
+    },
+    {
+      "position": 8,
+      "file": "08_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "10_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "08_interior.jpg"
+    },
+    {
+      "position": 9,
+      "file": "09_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "11_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "09_interior.jpg"
+    },
+    {
+      "position": 10,
+      "file": "10_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "12_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "10_detail.jpg"
+    },
+    {
+      "position": 11,
+      "file": "11_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "13_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "11_detail.jpg"
+    },
+    {
+      "position": 12,
+      "file": "12_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "14_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "12_interior.jpg"
+    },
+    {
+      "position": 13,
+      "file": "13_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "15_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "13_interior.jpg"
+    },
+    {
+      "position": 14,
+      "file": "14_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "16_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "14_interior.jpg"
+    },
+    {
+      "position": 15,
+      "file": "15_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "18_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "15_interior.jpg"
+    },
+    {
+      "position": 16,
+      "file": "16_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "19_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "16_detail.jpg"
+    },
+    {
+      "position": 17,
+      "file": "17_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "22_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "17_interior.jpg"
+    },
+    {
+      "position": 18,
+      "file": "18_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "23_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "18_interior.jpg"
+    },
+    {
+      "position": 19,
+      "file": "19_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "26_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "19_interior.jpg"
+    },
+    {
+      "position": 20,
+      "file": "20_interior.jpg",
+      "cls": "interior",
+      "source_live_file": "27_interior.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "20_interior.jpg"
+    },
+    {
+      "position": 21,
+      "file": "21_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "28_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "21_detail.jpg"
+    },
+    {
+      "position": 22,
+      "file": "22_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "29_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "22_detail.jpg"
+    }
+  ],
+  "dropped": [
+    {
+      "file": "05_interior.jpg",
+      "kind": "interior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Instrument cluster display content/time does not match source.; Infotainment screen UI/content does not match source.",
+      "status": "dropped"
+    },
+    {
+      "file": "07_detail.jpg",
+      "kind": "detail",
+      "reason": "vision_qc_failed_after_retries: paper,writing | Paper key tag remains visible in image 2.; Handwritten text on the key tag remains visible in image 2.",
+      "status": "dropped"
+    },
+    {
+      "file": "17_interior.jpg",
+      "kind": "interior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Factory label on sun visor was removed in image 2.; Possible minor interior detail/geometry alteration near rear side window and headrest post area.",
+      "status": "dropped"
+    },
+    {
+      "file": "20_detail.jpg",
+      "kind": "detail",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Factory label text inside headlamp changed in retouched image; Possible slight body/edge restyling near right bumper opening",
+      "status": "dropped"
+    },
+    {
+      "file": "21_interior.jpg",
+      "kind": "interior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Vehicle appearance was altered in retouch: engine cover branding/badging details changed.",
+      "status": "dropped"
+    },
+    {
+      "file": "24_interior.jpg",
+      "kind": "interior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Instrument cluster center display time changed from 5:39 in source to 5:38 in retouched image, violating exact screen fidelity requirement.",
+      "status": "dropped"
+    },
+    {
+      "file": "25_interior.jpg",
+      "kind": "interior",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Center infotainment screen content drifted from original and is not an exact match.",
+      "status": "dropped"
+    },
+    {
+      "file": "30_detail.jpg",
+      "kind": "detail",
+      "reason": "vision_qc_failed_after_retries: qc_pass_false | Screen content drifted from original; camera view and parking guideline overlays are not exact matches.; Top-down surround-view vehicle graphic was restyled/altered.; Original non-factory watermark/text was removed, but screen fidelity remains unacceptable.",
+      "status": "dropped"
+    }
+  ],
+  "ts": "2026-12-25T22:08:06-05:00",
+  "qc_batch1_v2": {
+    "drops": [],
+    "exterior_cleanup": [
+      "01_exterior_hero.jpg",
+      "02_exterior.jpg",
+      "03_exterior.jpg",
+      "04_exterior.jpg"
+    ],
+    "before_count": 22,
+    "after_count": 22,
+    "published": false
+  }
+}
