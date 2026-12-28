@@ -2,8 +2,8 @@
  "stock": "STK418916",
  "source_origin": "phase1_staged_sources",
  "source_count": 30,
- "staged_count": 20,
- "exteriors": 2,
+ "staged_count": 19,
+ "exteriors": 1,
  "interiors": 8,
  "details": 10,
  "removed": [
@@ -102,22 +102,12 @@
    "contacts": 3,
    "restored_minor_dent": false,
    "note": "Front 3/4 view of the car in a garage",
-   "previous_file": "01_exterior_hero.jpg"
+   "previous_file": "01_exterior_hero.jpg",
+   "position": 1,
+   "previous_file_before_wave4": "01_exterior_hero.jpg"
   },
   {
-   "file": "02_exterior.jpg",
-   "source": "06.jpg",
-   "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/06.jpg",
-   "cls": "exterior",
-   "why": "vision:exterior_full",
-   "basis": "carvana_studio_composite_retouched",
-   "contacts": 2,
-   "restored_minor_dent": false,
-   "note": "Rear 3/4 view of the car inside a garage",
-   "previous_file": "02_exterior.jpg"
-  },
-  {
-   "file": "03_detail.jpg",
+   "file": "02_detail.jpg",
    "source": "02.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/02.jpg",
    "cls": "detail",
@@ -128,10 +118,12 @@
    "note": "Close-up of a car wheel and tire",
    "upgrade_note": "interior_studio_retouch flare p3",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/03/02_p3.jpg",
-   "previous_file": "03_detail.jpg"
+   "previous_file": "03_detail.jpg",
+   "position": 2,
+   "previous_file_before_wave4": "03_detail.jpg"
   },
   {
-   "file": "04_detail.jpg",
+   "file": "03_detail.jpg",
    "source": "04.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/04.jpg",
    "cls": "detail",
@@ -142,10 +134,12 @@
    "note": "Close-up of a car wheel and tire",
    "upgrade_note": "interior_studio_retouch flare p3",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/04/04_p3.jpg",
-   "previous_file": "04_detail.jpg"
+   "previous_file": "04_detail.jpg",
+   "position": 3,
+   "previous_file_before_wave4": "04_detail.jpg"
   },
   {
-   "file": "05_detail.jpg",
+   "file": "04_detail.jpg",
    "source": "10.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/10.jpg",
    "cls": "detail",
@@ -156,10 +150,12 @@
    "note": "Close-up of interior trim with wood and metal accents",
    "upgrade_note": "interior_studio_retouch flare p2",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/05/10_p2.jpg",
-   "previous_file": "05_detail.jpg"
+   "previous_file": "05_detail.jpg",
+   "position": 4,
+   "previous_file_before_wave4": "05_detail.jpg"
   },
   {
-   "file": "06_detail.jpg",
+   "file": "05_detail.jpg",
    "source": "13.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/13.jpg",
    "cls": "detail",
@@ -170,10 +166,12 @@
    "note": "Close-up of a car wheel and tire",
    "upgrade_note": "interior_studio_retouch flare p3",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/06/13_p3.jpg",
-   "previous_file": "06_detail.jpg"
+   "previous_file": "06_detail.jpg",
+   "position": 5,
+   "previous_file_before_wave4": "06_detail.jpg"
   },
   {
-   "file": "07_detail.jpg",
+   "file": "06_detail.jpg",
    "source": "15.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/15.jpg",
    "cls": "detail",
@@ -184,10 +182,12 @@
    "note": "Close-up of a car wheel and tire",
    "upgrade_note": "interior_studio_retouch flare p3",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/07/15_p3.jpg",
-   "previous_file": "07_detail.jpg"
+   "previous_file": "07_detail.jpg",
+   "position": 6,
+   "previous_file_before_wave4": "07_detail.jpg"
   },
   {
-   "file": "08_detail.jpg",
+   "file": "07_detail.jpg",
    "source": "17.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/17.jpg",
    "cls": "detail",
@@ -198,10 +198,12 @@
    "note": "Close-up of the car's sunroof and roof area with water droplets",
    "upgrade_note": "interior_studio_retouch flare p3 + masked jeep/background cleanup",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/08_jeepclean2.jpg",
-   "previous_file": "08_detail.jpg"
+   "previous_file": "08_detail.jpg",
+   "position": 7,
+   "previous_file_before_wave4": "08_detail.jpg"
   },
   {
-   "file": "09_detail.jpg",
+   "file": "08_detail.jpg",
    "source": "22.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/22.jpg",
    "cls": "detail",
@@ -212,10 +214,12 @@
    "note": "Close-up of a screen showing vehicle details including model, mileage, VIN, and features.",
    "upgrade_note": "interior_studio_retouch flare p2; screen text matches source",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/13/22_p2.jpg",
-   "previous_file": "13_detail.jpg"
+   "previous_file": "13_detail.jpg",
+   "position": 8,
+   "previous_file_before_wave4": "09_detail.jpg"
   },
   {
-   "file": "10_interior.jpg",
+   "file": "09_interior.jpg",
    "source": "23.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/23.jpg",
    "cls": "interior",
@@ -226,10 +230,12 @@
    "note": "Steering wheel and center touchscreen visible inside the cabin",
    "upgrade_note": "interior_studio_retouch flare p2 + source screen lock",
    "upgrade_source": "/workspace/photo-standard/interior-ai/final/14_locked.jpg",
-   "previous_file": "14_interior.jpg"
+   "previous_file": "14_interior.jpg",
+   "position": 9,
+   "previous_file_before_wave4": "10_interior.jpg"
   },
   {
-   "file": "11_detail.jpg",
+   "file": "10_detail.jpg",
    "source": "24.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/24.jpg",
    "cls": "detail",
@@ -240,10 +246,12 @@
    "note": "Infotainment screen showing navigation map and vehicle status",
    "upgrade_note": "interior_studio_retouch flare p2; map UI matches source",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/15/24_p2.jpg",
-   "previous_file": "15_detail.jpg"
+   "previous_file": "15_detail.jpg",
+   "position": 10,
+   "previous_file_before_wave4": "11_detail.jpg"
   },
   {
-   "file": "12_interior.jpg",
+   "file": "11_interior.jpg",
    "source": "25.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/25.jpg",
    "cls": "interior",
@@ -254,10 +262,12 @@
    "note": "Steering wheel and part of dashboard with touchscreen visible",
    "upgrade_note": "interior_studio_retouch flare p2 + source screen lock",
    "upgrade_source": "/workspace/photo-standard/interior-ai/final/16_locked.jpg",
-   "previous_file": "16_interior.jpg"
+   "previous_file": "16_interior.jpg",
+   "position": 11,
+   "previous_file_before_wave4": "12_interior.jpg"
   },
   {
-   "file": "13_interior.jpg",
+   "file": "12_interior.jpg",
    "source": "26.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/26.jpg",
    "cls": "interior",
@@ -268,10 +278,12 @@
    "note": "Front cabin view showing seats, steering wheel, and dashboard",
    "upgrade_note": "interior_studio_retouch flare p3 + source screen lock; approved 26flare benchmark",
    "upgrade_source": "/workspace/photo-standard/interior-ai/final/17_locked.jpg",
-   "previous_file": "17_interior.jpg"
+   "previous_file": "17_interior.jpg",
+   "position": 12,
+   "previous_file_before_wave4": "13_interior.jpg"
   },
   {
-   "file": "14_interior.jpg",
+   "file": "13_interior.jpg",
    "source": "27.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/27.jpg",
    "cls": "interior",
@@ -282,10 +294,12 @@
    "note": "View of the car's interior showing the rearview mirror and dashboard screen",
    "upgrade_note": "interior_studio_retouch flare p3; screen lock skipped because alignment was unreliable and would shift the bezel",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/18/27_p3.jpg",
-   "previous_file": "18_interior.jpg"
+   "previous_file": "18_interior.jpg",
+   "position": 13,
+   "previous_file_before_wave4": "14_interior.jpg"
   },
   {
-   "file": "15_interior.jpg",
+   "file": "14_interior.jpg",
    "source": "28.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/28.jpg",
    "cls": "interior",
@@ -296,10 +310,12 @@
    "note": "Back seat area with leather upholstery and seat belts visible",
    "upgrade_note": "interior_studio_retouch flare p2",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/19/28_p2.jpg",
-   "previous_file": "19_interior.jpg"
+   "previous_file": "19_interior.jpg",
+   "position": 14,
+   "previous_file_before_wave4": "15_interior.jpg"
   },
   {
-   "file": "16_interior.jpg",
+   "file": "15_interior.jpg",
    "source": "29.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/29.jpg",
    "cls": "interior",
@@ -310,10 +326,12 @@
    "note": "open trunk cargo area",
    "upgrade_note": "interior_studio_retouch flare p2",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/20/29_p2.jpg",
-   "previous_file": "20_interior.jpg"
+   "previous_file": "20_interior.jpg",
+   "position": 15,
+   "previous_file_before_wave4": "16_interior.jpg"
   },
   {
-   "file": "17_detail.jpg",
+   "file": "16_detail.jpg",
    "source": "30.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/30.jpg",
    "cls": "detail",
@@ -324,10 +342,12 @@
    "note": "Vehicle manufacturing label with VIN and tire pressure information",
    "upgrade_note": "interior_studio_retouch flare p2; factory label text preserved",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/21/30_p2.jpg",
-   "previous_file": "21_detail.jpg"
+   "previous_file": "21_detail.jpg",
+   "position": 16,
+   "previous_file_before_wave4": "17_detail.jpg"
   },
   {
-   "file": "18_detail.jpg",
+   "file": "17_detail.jpg",
    "source": "31.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/31.jpg",
    "cls": "detail",
@@ -338,10 +358,12 @@
    "note": "Vehicle emission control information label",
    "upgrade_note": "interior_studio_retouch flare p2; factory label text preserved",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/22/31_p2.jpg",
-   "previous_file": "22_detail.jpg"
+   "previous_file": "22_detail.jpg",
+   "position": 17,
+   "previous_file_before_wave4": "18_detail.jpg"
   },
   {
-   "file": "19_interior.jpg",
+   "file": "18_interior.jpg",
    "source": "34.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/34.jpg",
    "cls": "interior",
@@ -352,10 +374,12 @@
    "note": "front trunk (frunk) cargo area",
    "upgrade_note": "interior_studio_retouch flare p2",
    "upgrade_source": "/workspace/photo-standard/interior-ai/run/23/34_p2.jpg",
-   "previous_file": "23_interior.jpg"
+   "previous_file": "23_interior.jpg",
+   "position": 18,
+   "previous_file_before_wave4": "19_interior.jpg"
   },
   {
-   "file": "20_interior.jpg",
+   "file": "19_interior.jpg",
    "source": "35.jpg",
    "source_path": "/workspace/missing-photos/images/5YJ3E1EA0PF418916/35.jpg",
    "cls": "interior",
@@ -366,7 +390,9 @@
    "note": "Front passenger seat and dashboard interior view",
    "upgrade_note": "interior_studio_retouch flare masked p4 + source screen lock",
    "upgrade_source": "/workspace/photo-standard/interior-ai/final/24_locked.jpg",
-   "previous_file": "24_interior.jpg"
+   "previous_file": "24_interior.jpg",
+   "position": 19,
+   "previous_file_before_wave4": "20_interior.jpg"
   }
  ],
  "ts": "2026-12-25T17:42:44-0500",
@@ -376,5 +402,7 @@
   "published": false,
   "note": "Staged for Quality Control review only. Not pushed live."
  },
- "published": true
+ "published": true,
+ "total": 19,
+ "note": "QC Wave 4 2026-12-28: removed 1 defect frame(s): 02_exterior.jpg"
 }

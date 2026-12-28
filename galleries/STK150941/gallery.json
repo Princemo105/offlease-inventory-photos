@@ -1,0 +1,148 @@
+{
+ "stock": "STK150941",
+ "vin": "5YJXCAE25KF150941",
+ "total": 20,
+ "order": [
+  {
+   "position": 1,
+   "file": "01_exterior_hero.jpg",
+   "cls": "exterior",
+   "source": "01_exterior_hero.jpg",
+   "previous_file_before_wave4": "01_exterior_hero.jpg"
+  },
+  {
+   "position": 2,
+   "file": "02_exterior.jpg",
+   "cls": "exterior",
+   "source": "02_exterior.jpg",
+   "previous_file_before_wave4": "02_exterior.jpg"
+  },
+  {
+   "position": 3,
+   "file": "03_exterior.jpg",
+   "cls": "exterior",
+   "source": "03_exterior.jpg",
+   "previous_file_before_wave4": "03_exterior.jpg"
+  },
+  {
+   "position": 4,
+   "file": "04_exterior.jpg",
+   "cls": "exterior",
+   "source": "04_exterior.jpg",
+   "previous_file_before_wave4": "04_exterior.jpg"
+  },
+  {
+   "position": 5,
+   "file": "05_exterior.jpg",
+   "cls": "exterior",
+   "source": "05_exterior.jpg",
+   "previous_file_before_wave4": "05_exterior.jpg"
+  },
+  {
+   "position": 6,
+   "file": "06_exterior.jpg",
+   "cls": "exterior",
+   "source": "06_exterior.jpg",
+   "previous_file_before_wave4": "06_exterior.jpg"
+  },
+  {
+   "position": 7,
+   "file": "07_interior.jpg",
+   "cls": "interior",
+   "source": "07_interior.jpg",
+   "previous_file_before_wave4": "07_interior.jpg"
+  },
+  {
+   "position": 8,
+   "file": "08_interior.jpg",
+   "cls": "interior",
+   "source": "08_interior.jpg",
+   "previous_file_before_wave4": "08_interior.jpg"
+  },
+  {
+   "position": 9,
+   "file": "09_interior.jpg",
+   "cls": "interior",
+   "source": "09_interior.jpg",
+   "previous_file_before_wave4": "09_interior.jpg"
+  },
+  {
+   "position": 10,
+   "file": "10_detail.jpg",
+   "cls": "detail",
+   "source": "10_detail.jpg",
+   "previous_file_before_wave4": "10_detail.jpg"
+  },
+  {
+   "position": 11,
+   "file": "11_detail.jpg",
+   "cls": "detail",
+   "source": "11_detail.jpg",
+   "previous_file_before_wave4": "11_detail.jpg"
+  },
+  {
+   "position": 12,
+   "file": "12_detail.jpg",
+   "cls": "detail",
+   "source": "12_detail.jpg",
+   "previous_file_before_wave4": "12_detail.jpg"
+  },
+  {
+   "position": 13,
+   "file": "13_interior.jpg",
+   "cls": "interior",
+   "source": "13_interior.jpg",
+   "previous_file_before_wave4": "13_interior.jpg"
+  },
+  {
+   "position": 14,
+   "file": "14_detail.jpg",
+   "cls": "detail",
+   "source": "14_detail.jpg",
+   "previous_file_before_wave4": "14_detail.jpg"
+  },
+  {
+   "position": 15,
+   "file": "15_interior.jpg",
+   "cls": "interior",
+   "source": "15_interior.jpg",
+   "previous_file_before_wave4": "15_interior.jpg"
+  },
+  {
+   "position": 16,
+   "file": "16_interior.jpg",
+   "cls": "interior",
+   "source": "16_interior.jpg",
+   "previous_file_before_wave4": "16_interior.jpg"
+  },
+  {
+   "position": 17,
+   "file": "17_detail.jpg",
+   "cls": "detail",
+   "source": "17_detail.jpg",
+   "previous_file_before_wave4": "17_detail.jpg"
+  },
+  {
+   "position": 18,
+   "file": "18_detail.jpg",
+   "cls": "detail",
+   "source": "18_detail.jpg",
+   "previous_file_before_wave4": "18_detail.jpg"
+  },
+  {
+   "position": 19,
+   "file": "19_detail.jpg",
+   "cls": "detail",
+   "source": "19_detail.jpg",
+   "previous_file_before_wave4": "19_detail.jpg"
+  },
+  {
+   "position": 20,
+   "file": "20_interior.jpg",
+   "cls": "interior",
+   "source": "20_interior.jpg",
+   "previous_file_before_wave4": "20_interior.jpg"
+  }
+ ],
+ "note": "gallery.json synthesized by QC Wave 4 from galleries/index.json + published files (none existed before); QC Wave 4 2026-12-28: removed 1 defect frame(s): 21_interior.jpg"
+}

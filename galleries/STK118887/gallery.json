@@ -1,0 +1,141 @@
+{
+ "stock": "STK118887",
+ "vin": "7SAYGDEE3PA118887",
+ "total": 19,
+ "order": [
+  {
+   "position": 1,
+   "file": "01_exterior_hero.jpg",
+   "cls": "exterior",
+   "source": "01_exterior_hero.jpg",
+   "previous_file_before_wave4": "01_exterior_hero.jpg"
+  },
+  {
+   "position": 2,
+   "file": "02_exterior.jpg",
+   "cls": "exterior",
+   "source": "02_exterior.jpg",
+   "previous_file_before_wave4": "02_exterior.jpg"
+  },
+  {
+   "position": 3,
+   "file": "03_exterior.jpg",
+   "cls": "exterior",
+   "source": "03_exterior.jpg",
+   "previous_file_before_wave4": "03_exterior.jpg"
+  },
+  {
+   "position": 4,
+   "file": "04_interior.jpg",
+   "cls": "interior",
+   "source": "04_interior.jpg",
+   "previous_file_before_wave4": "04_interior.jpg"
+  },
+  {
+   "position": 5,
+   "file": "05_interior.jpg",
+   "cls": "interior",
+   "source": "05_interior.jpg",
+   "previous_file_before_wave4": "05_interior.jpg"
+  },
+  {
+   "position": 6,
+   "file": "06_interior.jpg",
+   "cls": "interior",
+   "source": "06_interior.jpg",
+   "previous_file_before_wave4": "06_interior.jpg"
+  },
+  {
+   "position": 7,
+   "file": "07_interior.jpg",
+   "cls": "interior",
+   "source": "08_interior.jpg",
+   "previous_file_before_wave4": "08_interior.jpg"
+  },
+  {
+   "position": 8,
+   "file": "08_detail.jpg",
+   "cls": "detail",
+   "source": "10_detail.jpg",
+   "previous_file_before_wave4": "10_detail.jpg"
+  },
+  {
+   "position": 9,
+   "file": "09_interior.jpg",
+   "cls": "interior",
+   "source": "11_interior.jpg",
+   "previous_file_before_wave4": "11_interior.jpg"
+  },
+  {
+   "position": 10,
+   "file": "10_interior.jpg",
+   "cls": "interior",
+   "source": "12_interior.jpg",
+   "previous_file_before_wave4": "12_interior.jpg"
+  },
+  {
+   "position": 11,
+   "file": "11_interior.jpg",
+   "cls": "interior",
+   "source": "13_interior.jpg",
+   "previous_file_before_wave4": "13_interior.jpg"
+  },
+  {
+   "position": 12,
+   "file": "12_detail.jpg",
+   "cls": "detail",
+   "source": "14_detail.jpg",
+   "previous_file_before_wave4": "14_detail.jpg"
+  },
+  {
+   "position": 13,
+   "file": "13_detail.jpg",
+   "cls": "detail",
+   "source": "15_detail.jpg",
+   "previous_file_before_wave4": "15_detail.jpg"
+  },
+  {
+   "position": 14,
+   "file": "14_detail.jpg",
+   "cls": "detail",
+   "source": "16_detail.jpg",
+   "previous_file_before_wave4": "16_detail.jpg"
+  },
+  {
+   "position": 15,
+   "file": "15_interior.jpg",
+   "cls": "interior",
+   "source": "17_interior.jpg",
+   "previous_file_before_wave4": "17_interior.jpg"
+  },
+  {
+   "position": 16,
+   "file": "16_interior.jpg",
+   "cls": "interior",
+   "source": "18_interior.jpg",
+   "previous_file_before_wave4": "18_interior.jpg"
+  },
+  {
+   "position": 17,
+   "file": "17_detail.jpg",
+   "cls": "detail",
+   "source": "19_detail.jpg",
+   "previous_file_before_wave4": "19_detail.jpg"
+  },
+  {
+   "position": 18,
+   "file": "18_interior.jpg",
+   "cls": "interior",
+   "source": "20_interior.jpg",
+   "previous_file_before_wave4": "20_interior.jpg"
+  },
+  {
+   "position": 19,
+   "file": "19_detail.jpg",
+   "cls": "detail",
+   "source": "21_detail.jpg",
+   "previous_file_before_wave4": "21_detail.jpg"
+  }
+ ],
+ "note": "gallery.json synthesized by QC Wave 4 from galleries/index.json + published files (none existed before); QC Wave 4 2026-12-28: removed 2 defect frame(s): 07_detail.jpg, 09_interior.jpg"
+}
