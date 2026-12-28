@@ -2,144 +2,165 @@
  "stock": "STK673408",
  "vin": "5YJ3E1EA6PF673408",
  "source_dir": "/workspace/photo-standard/dc-pulls/STK673408",
- "total": 27,
+ "total": 26,
  "hero_basis": "dealercenter_first_clean_photo",
- "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded; QC Wave 2 2026-12-27: removed 1 defect frame(s): 12_exterior.jpg",
  "order": [
   {
    "position": 1,
    "file": "01_exterior_hero.jpg",
-   "source": "01.jpg"
+   "source": "01.jpg",
+   "previous_file_before_wave2": "01_exterior_hero.jpg"
   },
   {
    "position": 2,
    "file": "02_exterior.jpg",
-   "source": "02.jpg"
+   "source": "02.jpg",
+   "previous_file_before_wave2": "02_exterior.jpg"
   },
   {
    "position": 3,
    "file": "03_exterior.jpg",
-   "source": "03.jpg"
+   "source": "03.jpg",
+   "previous_file_before_wave2": "03_exterior.jpg"
   },
   {
    "position": 4,
    "file": "04_exterior.jpg",
-   "source": "04.jpg"
+   "source": "04.jpg",
+   "previous_file_before_wave2": "04_exterior.jpg"
   },
   {
    "position": 5,
    "file": "05_exterior.jpg",
-   "source": "05.jpg"
+   "source": "05.jpg",
+   "previous_file_before_wave2": "05_exterior.jpg"
   },
   {
    "position": 6,
    "file": "06_exterior.jpg",
-   "source": "06.jpg"
+   "source": "06.jpg",
+   "previous_file_before_wave2": "06_exterior.jpg"
   },
   {
    "position": 7,
    "file": "07_exterior.jpg",
-   "source": "07.jpg"
+   "source": "07.jpg",
+   "previous_file_before_wave2": "07_exterior.jpg"
   },
   {
    "position": 8,
    "file": "08_exterior.jpg",
-   "source": "08.jpg"
+   "source": "08.jpg",
+   "previous_file_before_wave2": "08_exterior.jpg"
   },
   {
    "position": 9,
    "file": "09_exterior.jpg",
-   "source": "09.jpg"
+   "source": "09.jpg",
+   "previous_file_before_wave2": "09_exterior.jpg"
   },
   {
    "position": 10,
    "file": "10_exterior.jpg",
-   "source": "10.jpg"
+   "source": "10.jpg",
+   "previous_file_before_wave2": "10_exterior.jpg"
   },
   {
    "position": 11,
    "file": "11_exterior.jpg",
-   "source": "11.jpg"
+   "source": "11.jpg",
+   "previous_file_before_wave2": "11_exterior.jpg"
   },
   {
    "position": 12,
    "file": "12_exterior.jpg",
-   "source": "12.jpg"
+   "source": "13.jpg",
+   "previous_file_before_wave2": "13_exterior.jpg"
   },
   {
    "position": 13,
    "file": "13_exterior.jpg",
-   "source": "13.jpg"
+   "source": "14.jpg",
+   "previous_file_before_wave2": "14_exterior.jpg"
   },
   {
    "position": 14,
    "file": "14_exterior.jpg",
-   "source": "14.jpg"
+   "source": "15.jpg",
+   "previous_file_before_wave2": "15_exterior.jpg"
   },
   {
    "position": 15,
    "file": "15_exterior.jpg",
-   "source": "15.jpg"
+   "source": "16.jpg",
+   "previous_file_before_wave2": "16_exterior.jpg"
   },
   {
    "position": 16,
    "file": "16_exterior.jpg",
-   "source": "16.jpg"
+   "source": "17.jpg",
+   "previous_file_before_wave2": "17_exterior.jpg"
   },
   {
    "position": 17,
    "file": "17_exterior.jpg",
-   "source": "17.jpg"
+   "source": "18.jpg",
+   "previous_file_before_wave2": "18_exterior.jpg"
   },
   {
    "position": 18,
    "file": "18_exterior.jpg",
-   "source": "18.jpg"
+   "source": "19.jpg",
+   "previous_file_before_wave2": "19_exterior.jpg"
   },
   {
    "position": 19,
    "file": "19_exterior.jpg",
-   "source": "19.jpg"
+   "source": "20.jpg",
+   "previous_file_before_wave2": "20_exterior.jpg"
   },
   {
    "position": 20,
    "file": "20_exterior.jpg",
-   "source": "20.jpg"
+   "source": "21.jpg",
+   "previous_file_before_wave2": "21_exterior.jpg"
   },
   {
    "position": 21,
    "file": "21_exterior.jpg",
-   "source": "21.jpg"
+   "source": "22.jpg",
+   "previous_file_before_wave2": "22_exterior.jpg"
   },
   {
    "position": 22,
    "file": "22_exterior.jpg",
-   "source": "22.jpg"
+   "source": "23.jpg",
+   "previous_file_before_wave2": "23_exterior.jpg"
   },
   {
    "position": 23,
    "file": "23_exterior.jpg",
-   "source": "23.jpg"
+   "source": "24.jpg",
+   "previous_file_before_wave2": "24_exterior.jpg"
   },
   {
    "position": 24,
    "file": "24_exterior.jpg",
-   "source": "24.jpg"
+   "source": "25.jpg",
+   "previous_file_before_wave2": "25_exterior.jpg"
   },
   {
    "position": 25,
    "file": "25_exterior.jpg",
-   "source": "25.jpg"
+   "source": "26.jpg",
+   "previous_file_before_wave2": "26_exterior.jpg"
   },
   {
    "position": 26,
    "file": "26_exterior.jpg",
-   "source": "26.jpg"
-  },
-  {
-   "position": 27,
-   "file": "27_exterior.jpg",
-   "source": "27.jpg"
+   "source": "27.jpg",
+   "previous_file_before_wave2": "27_exterior.jpg"
   }
  ]
 }
