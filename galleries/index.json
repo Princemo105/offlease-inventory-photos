@@ -1,7 +1,7 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries",
-  "generated": "2026-12-28T05:29:57Z",
-  "photo_count": 5019,
+  "generated": "2026-12-28T06:37:01Z",
+  "photo_count": 4970,
   "vehicle_count": 225,
   "vehicles": {
     "027060": {
@@ -10080,7 +10080,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/01_exterior_hero.jpg",
@@ -10099,15 +10098,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/12_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/13_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/14_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/15_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/16_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK678049/15_exterior.jpg"
       ],
-      "total": 16,
+      "total": 15,
       "vin": "5YJ3E1EA7PF678049"
     },
     "STK681565": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -10142,15 +10139,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK681565/13_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK681565/14_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK681565/15_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK681565/16_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK681565/17_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK681565/16_exterior.jpg"
       ],
-      "total": 17,
+      "total": 16,
       "vin": "WDDSJ4EB7JN681565"
     },
     "STK684946": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -10213,17 +10208,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK684946/27_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK684946/28_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK684946/29_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK684946/30_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK684946/31_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK684946/30_exterior.jpg"
       ],
-      "total": 31,
+      "total": 30,
       "vin": "5XYPG4A50LG684946"
     },
     "STK697898": {
       "classes": [
-        "exterior",
-        "exterior",
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -10272,12 +10263,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/20_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/21_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/22_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/23_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/24_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/26_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK697898/23_exterior.jpg"
       ],
-      "total": 26,
+      "total": 23,
       "vin": "5YJ3E1EA4PF697898"
     },
     "STK700582": {
@@ -10357,7 +10345,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/01_exterior_hero.jpg",
@@ -10386,15 +10373,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/22_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/23_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/24_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/26_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK708097/25_exterior.jpg"
       ],
-      "total": 26,
+      "total": 25,
       "vin": "3CZRZ2H53SM708097"
     },
     "STK710759": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -10427,16 +10412,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK710759/12_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK710759/13_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK710759/14_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK710759/15_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK710759/16_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK710759/15_exterior.jpg"
       ],
-      "total": 16,
+      "total": 15,
       "vin": "3CZRZ1H37RM710759"
     },
     "STK717843": {
       "classes": [
-        "exterior",
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -10491,11 +10473,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/23_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/24_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/28_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK717843/26_exterior.jpg"
       ],
-      "total": 28,
+      "total": 26,
       "vin": "1GYKPHRS3RZ717843"
     },
     "STK723269": {
@@ -10574,8 +10554,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/01_exterior_hero.jpg",
@@ -10603,11 +10581,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/21_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/22_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/23_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/24_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/26_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK731001/24_exterior.jpg"
       ],
-      "total": 26,
+      "total": 24,
       "vin": "5YJ3E1EBXRF731001"
     },
     "STK733125": {
@@ -10685,11 +10661,9 @@
         "interior",
         "interior",
         "interior",
-        "interior",
         "detail",
         "detail",
-        "interior",
-        "detail"
+        "interior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/01_exterior_hero.jpg",
       "photos": [
@@ -10707,13 +10681,11 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/12_interior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/13_interior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/14_interior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/15_interior.jpg",
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/15_detail.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/16_detail.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/17_detail.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/18_interior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/19_detail.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK746819/17_interior.jpg"
       ],
-      "total": 19,
+      "total": 17,
       "vin": "7SAYGDED1TA746819"
     },
     "STK752150": {
@@ -10895,7 +10867,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/01_exterior_hero.jpg",
@@ -10914,10 +10885,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/12_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/13_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/14_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/15_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/16_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK785300/15_exterior.jpg"
       ],
-      "total": 16,
+      "total": 15,
       "vin": "5YJ3E1EA5RF785300"
     },
     "STK802107": {
@@ -10967,12 +10937,7 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
-        "detail",
-        "detail",
-        "detail",
-        "detail",
-        "detail"
+        "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/01_exterior_hero.jpg",
       "photos": [
@@ -10982,14 +10947,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/04_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/05_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/06_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/07_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/08_detail.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/09_detail.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/10_detail.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/11_detail.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/12_detail.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK805702/07_exterior.jpg"
       ],
-      "total": 12,
+      "total": 7,
       "vin": "JF1VA1B64G9805702"
     },
     "STK809209": {
@@ -11070,7 +11030,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/01_exterior_hero.jpg",
@@ -11104,15 +11063,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/27_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/28_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/29_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/30_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/31_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK811206/30_exterior.jpg"
       ],
-      "total": 31,
+      "total": 30,
       "vin": "JF1VBAL66P9811206"
     },
     "STK827625": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -11173,15 +11130,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK827625/26_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK827625/27_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK827625/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK827625/29_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK827625/30_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK827625/29_exterior.jpg"
       ],
-      "total": 30,
+      "total": 29,
       "vin": "3N1CN8EV0NL827625"
     },
     "STK883390": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -11206,16 +11161,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK883390/08_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK883390/09_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK883390/10_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK883390/11_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK883390/12_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK883390/11_exterior.jpg"
       ],
-      "total": 12,
+      "total": 11,
       "vin": "5YJ3E1EAXSF883390"
     },
     "STK890973": {
       "classes": [
-        "exterior",
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -11266,11 +11218,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/21_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/22_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/23_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/24_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/26_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK890973/24_exterior.jpg"
       ],
-      "total": 26,
+      "total": 24,
       "vin": "5YJ3E1EB2SF890973"
     },
     "STK922622": {
@@ -11504,7 +11454,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/01_exterior_hero.jpg",
@@ -11523,10 +11472,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/12_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/13_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/14_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/15_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/16_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKA01515/15_exterior.jpg"
       ],
-      "total": 16,
+      "total": 15,
       "vin": "3FMTK1SS0MMA01515"
     },
     "STKA26241": {
@@ -11645,7 +11593,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/01_exterior_hero.jpg",
@@ -11677,15 +11624,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/26_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB44540/28_exterior.jpg"
       ],
-      "total": 29,
+      "total": 28,
       "vin": "3MW5R1J05L8B44540"
     },
     "STKB64977": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -11748,16 +11693,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB64977/27_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB64977/28_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB64977/29_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB64977/30_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB64977/31_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB64977/30_exterior.jpg"
       ],
-      "total": 31,
+      "total": 30,
       "vin": "1FTEW1EP5NFB64977"
     },
     "STKB70355": {
       "classes": [
-        "exterior",
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -11814,18 +11756,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/24_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKB70355/27_exterior.jpg"
       ],
-      "total": 29,
+      "total": 27,
       "vin": "3MW5R1J06M8B70355"
     },
     "STKBN497152": {
       "classes": [
-        "exterior",
-        "exterior",
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -11876,12 +11813,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/21_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/22_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/23_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/24_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/27_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKBN497152/24_exterior.jpg"
       ],
-      "total": 27,
+      "total": 24,
       "vin": "1N4AL2AP8BN497152"
     },
     "STKC28304": {
@@ -12037,7 +11971,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/01_exterior_hero.jpg",
@@ -12065,16 +11998,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/21_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/22_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/23_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/24_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/25_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKD5735859/24_exterior.jpg"
       ],
-      "total": 25,
+      "total": 24,
       "vin": "KNAFU4A27D5735859"
     },
     "STKDC646281": {
       "classes": [
-        "exterior",
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12117,16 +12047,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/17_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/18_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/19_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/20_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/21_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/22_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKDC646281/20_exterior.jpg"
       ],
-      "total": 22,
+      "total": 20,
       "vin": "5N1AR2MM3DC646281"
     },
     "STKE39908": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12185,15 +12112,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKE39908/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKE39908/26_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKE39908/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKE39908/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKE39908/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKE39908/28_exterior.jpg"
       ],
-      "total": 29,
+      "total": 28,
       "vin": "3MW69FF06R8E39908"
     },
     "STKFR556583": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12250,15 +12175,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKFR556583/24_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKFR556583/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKFR556583/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKFR556583/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKFR556583/28_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKFR556583/27_exterior.jpg"
       ],
-      "total": 28,
+      "total": 27,
       "vin": "1GNSCJKCXFR556583"
     },
     "STKH21598": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12317,15 +12240,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKH21598/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKH21598/26_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKH21598/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKH21598/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKH21598/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKH21598/28_exterior.jpg"
       ],
-      "total": 29,
+      "total": 28,
       "vin": "WBA5R7C51KFH21598"
     },
     "STKHZ204898": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12380,10 +12301,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKHZ204898/23_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKHZ204898/24_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKHZ204898/25_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKHZ204898/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKHZ204898/27_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKHZ204898/26_exterior.jpg"
       ],
-      "total": 27,
+      "total": 26,
       "vin": "1GYKNBRS3HZ204898"
     },
     "STKJ5072385": {
@@ -12477,8 +12397,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/01_exterior_hero.jpg",
@@ -12503,16 +12421,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/18_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/19_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/20_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/21_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/22_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/23_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKJ61718/21_exterior.jpg"
       ],
-      "total": 23,
+      "total": 21,
       "vin": "WBA53AP00NCJ61718"
     },
     "STKNE003041": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12569,15 +12484,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNE003041/24_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNE003041/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNE003041/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNE003041/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNE003041/28_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNE003041/27_exterior.jpg"
       ],
-      "total": 28,
+      "total": 27,
       "vin": "19XFL1H85NE003041"
     },
     "STKNRA37412": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12612,15 +12525,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNRA37412/13_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNRA37412/14_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNRA37412/15_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNRA37412/16_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNRA37412/17_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKNRA37412/16_exterior.jpg"
       ],
-      "total": 17,
+      "total": 16,
       "vin": "3FTTW8E32NRA37412"
     },
     "STKP65138": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12659,15 +12570,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKP65138/15_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKP65138/16_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKP65138/17_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKP65138/18_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKP65138/19_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKP65138/18_exterior.jpg"
       ],
-      "total": 19,
+      "total": 18,
       "vin": "5UX43DP02P9P65138"
     },
     "STKPC635279": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12726,10 +12635,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKPC635279/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKPC635279/26_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKPC635279/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKPC635279/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKPC635279/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKPC635279/28_exterior.jpg"
       ],
-      "total": 29,
+      "total": 28,
       "vin": "1C4RDHAG0PC635279"
     },
     "STKPR141159": {
@@ -12892,8 +12800,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/01_exterior_hero.jpg",
@@ -12924,16 +12830,13 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/24_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/26_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKR45711/27_exterior.jpg"
       ],
-      "total": 29,
+      "total": 27,
       "vin": "5UX43DP08P9R45711"
     },
     "STKSU630088": {
       "classes": [
-        "exterior",
         "exterior",
         "exterior",
         "exterior",
@@ -12992,10 +12895,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKSU630088/25_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKSU630088/26_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKSU630088/27_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKSU630088/28_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKSU630088/29_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STKSU630088/28_exterior.jpg"
       ],
-      "total": 29,
+      "total": 28,
       "vin": "4T1DAACK9SU630088"
     }
   }
