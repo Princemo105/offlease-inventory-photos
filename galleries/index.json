@@ -1,7 +1,7 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries",
   "generated": "2026-12-26T14:04:17Z",
-  "photo_count": 5189,
+  "photo_count": 5185,
   "vehicle_count": 225,
   "vehicles": {
     "027060": {
@@ -8622,10 +8622,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
-        "exterior",
-        "exterior",
-        "exterior",
         "exterior"
       ],
       "hero": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/01_exterior_hero.jpg",
@@ -8646,13 +8642,9 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/14_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/15_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/16_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/17_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/18_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/19_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/20_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/21_exterior.jpg"
+        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK550081/17_exterior.jpg"
       ],
-      "total": 21,
+      "total": 17,
       "vin": "5YJ3E1EAXPF550081"
     },
     "STK551826": {
