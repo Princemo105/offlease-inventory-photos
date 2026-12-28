@@ -2,9 +2,9 @@
  "stock": "STK207337",
  "vin": "5XYP2DHC5NG207337",
  "source_dir": "/workspace/photo-standard/dc-pulls/STK207337",
- "total": 31,
+ "total": 30,
  "hero_basis": "dealercenter_first_clean_photo",
- "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded; QC Wave 1 2026-12-27: removed 1 defect frame(s): 31_exterior.jpg; scrubbed Galaxy A15 5G watermark on 24 frame(s)",
  "order": [
   {
    "position": 1,
@@ -155,11 +155,6 @@
    "position": 30,
    "file": "30_exterior.jpg",
    "source": "30.jpg"
-  },
-  {
-   "position": 31,
-   "file": "31_exterior.jpg",
-   "source": "31.jpg"
   }
  ]
 }

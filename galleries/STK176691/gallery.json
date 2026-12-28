@@ -2,9 +2,9 @@
  "stock": "STK176691",
  "vin": "JTJBARBZ8J2176691",
  "source_dir": "/workspace/photo-standard/dc-pulls/STK176691",
- "total": 17,
+ "total": 16,
  "hero_basis": "dealercenter_first_clean_photo",
- "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded; QC Wave 1 2026-12-27: removed 1 defect frame(s): 17_exterior.jpg",
  "order": [
   {
    "position": 1,
@@ -85,11 +85,6 @@
    "position": 16,
    "file": "16_exterior.jpg",
    "source": "16.jpg"
-  },
-  {
-   "position": 17,
-   "file": "17_exterior.jpg",
-   "source": "17.jpg"
   }
  ]
 }

@@ -2,9 +2,9 @@
  "stock": "STK240048",
  "vin": "5YFP4MCE6SP240048",
  "source_dir": "/workspace/photo-standard/dc-pulls/STK240048",
- "total": 20,
+ "total": 19,
  "hero_basis": "dealercenter_first_clean_photo",
- "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded; QC Wave 1 2026-12-27: removed 1 defect frame(s): 19_exterior.jpg",
  "order": [
   {
    "position": 1,
@@ -99,11 +99,6 @@
   {
    "position": 19,
    "file": "19_exterior.jpg",
-   "source": "19.jpg"
-  },
-  {
-   "position": 20,
-   "file": "20_exterior.jpg",
    "source": "20.jpg"
   }
  ]

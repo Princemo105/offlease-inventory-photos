@@ -2,9 +2,9 @@
  "stock": "STK15733",
  "vin": "WBA4J1C51KBM15733",
  "source_dir": "/workspace/photo-standard/dc-pulls/STK15733",
- "total": 16,
+ "total": 14,
  "hero_basis": "dealercenter_first_clean_photo",
- "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded; QC Wave 1 2026-12-27: removed 2 defect frame(s): 06_exterior.jpg, 16_exterior.jpg",
  "order": [
   {
    "position": 1,
@@ -34,57 +34,47 @@
   {
    "position": 6,
    "file": "06_exterior.jpg",
-   "source": "07.jpg"
+   "source": "08.jpg"
   },
   {
    "position": 7,
    "file": "07_exterior.jpg",
-   "source": "08.jpg"
+   "source": "09.jpg"
   },
   {
    "position": 8,
    "file": "08_exterior.jpg",
-   "source": "09.jpg"
+   "source": "10.jpg"
   },
   {
    "position": 9,
    "file": "09_exterior.jpg",
-   "source": "10.jpg"
+   "source": "11.jpg"
   },
   {
    "position": 10,
    "file": "10_exterior.jpg",
-   "source": "11.jpg"
+   "source": "12.jpg"
   },
   {
    "position": 11,
    "file": "11_exterior.jpg",
-   "source": "12.jpg"
+   "source": "13.jpg"
   },
   {
    "position": 12,
    "file": "12_exterior.jpg",
-   "source": "13.jpg"
+   "source": "14.jpg"
   },
   {
    "position": 13,
    "file": "13_exterior.jpg",
-   "source": "14.jpg"
+   "source": "15.jpg"
   },
   {
    "position": 14,
    "file": "14_exterior.jpg",
-   "source": "15.jpg"
-  },
-  {
-   "position": 15,
-   "file": "15_exterior.jpg",
    "source": "16.jpg"
-  },
-  {
-   "position": 16,
-   "file": "16_exterior.jpg",
-   "source": "17.jpg"
   }
  ]
 }

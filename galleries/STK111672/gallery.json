@@ -2,9 +2,9 @@
  "stock": "STK111672",
  "vin": "JTDEPRAE1LJ111672",
  "source_dir": "/workspace/photo-standard/dc-pulls/STK111672",
- "total": 27,
+ "total": 25,
  "hero_basis": "dealercenter_first_clean_photo",
- "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded",
+ "note": "DealerCenter photo gallery published to fix 1-photo VDPs; original DC pixels copied unchanged; promo screenshots, shared promo slides, placeholders and exact duplicates excluded; QC Wave 1 2026-12-27: removed 2 defect frame(s): 24_exterior.jpg, 27_exterior.jpg",
  "order": [
   {
    "position": 1,
@@ -124,22 +124,12 @@
   {
    "position": 24,
    "file": "24_exterior.jpg",
-   "source": "24.jpg"
+   "source": "25.jpg"
   },
   {
    "position": 25,
    "file": "25_exterior.jpg",
-   "source": "25.jpg"
-  },
-  {
-   "position": 26,
-   "file": "26_exterior.jpg",
    "source": "26.jpg"
-  },
-  {
-   "position": 27,
-   "file": "27_exterior.jpg",
-   "source": "27.jpg"
   }
  ]
 }
