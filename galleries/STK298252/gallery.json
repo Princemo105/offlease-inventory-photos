@@ -79,43 +79,7 @@
     },
     {
       "position": 8,
-      "file": "08_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "09_detail.jpg",
-      "source": "09_20261208204414-23ec343b-e512-4f2f-aabc-718823dc0e9e.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "08_detail.jpg"
-    },
-    {
-      "position": 9,
-      "file": "09_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "10_detail.jpg",
-      "source": "10_20261208204414-14fade62-cb91-41f2-90d6-91250c08d35c.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "09_detail.jpg"
-    },
-    {
-      "position": 10,
-      "file": "10_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "11_detail.jpg",
-      "source": "11_20261208204414-e8e30097-08b4-44b1-87e9-0af61b03bf04.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "10_detail.jpg"
-    },
-    {
-      "position": 11,
-      "file": "11_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "12_detail.jpg",
-      "source": "12_20261208204414-cce3e19a-0cc7-4a8f-92ea-730721820089.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "11_detail.jpg"
-    },
-    {
-      "position": 12,
-      "file": "12_interior.jpg",
+      "file": "08_interior.jpg",
       "cls": "interior",
       "source_live_file": "13_interior.jpg",
       "source": "13_20261208203231-c37d6049-80e0-4ef6-806b-1d57e6b2e9a7.jpg",
@@ -123,8 +87,8 @@
       "previous_staged_file": "12_interior.jpg"
     },
     {
-      "position": 13,
-      "file": "13_interior.jpg",
+      "position": 9,
+      "file": "09_interior.jpg",
       "cls": "interior",
       "source_live_file": "14_interior.jpg",
       "source": "14_20261208203231-c8596d7f-a5b3-4b29-a391-327cf7b47b0d.jpg",
@@ -132,17 +96,8 @@
       "previous_staged_file": "13_interior.jpg"
     },
     {
-      "position": 14,
-      "file": "14_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "15_detail.jpg",
-      "source": "15_20261208203231-f0163010-682d-4191-b8b7-f248978ea16c.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "14_detail.jpg"
-    },
-    {
-      "position": 15,
-      "file": "15_interior.jpg",
+      "position": 10,
+      "file": "10_interior.jpg",
       "cls": "interior",
       "source_live_file": "19_interior.jpg",
       "source": "19_20261208203231-4ea88757-032a-4cc7-8969-d06b2da1ec61.jpg",
@@ -150,8 +105,8 @@
       "previous_staged_file": "15_interior.jpg"
     },
     {
-      "position": 16,
-      "file": "16_interior.jpg",
+      "position": 11,
+      "file": "11_interior.jpg",
       "cls": "interior",
       "source_live_file": "20_interior.jpg",
       "source": "20_20261208203231-e9a9551a-6c87-4b54-b48f-0fb8183e4158.jpg",
@@ -159,13 +114,58 @@
       "previous_staged_file": "16_interior.jpg"
     },
     {
-      "position": 17,
-      "file": "17_interior.jpg",
+      "position": 12,
+      "file": "12_interior.jpg",
       "cls": "interior",
       "source_live_file": "21_interior.jpg",
       "source": "21_20261208203231-8f04d5e4-6c41-4c83-853c-7ced52cb1bcc.jpg",
       "treatment": "26flare_strict_showroom_retouch",
       "previous_staged_file": "17_interior.jpg"
+    },
+    {
+      "position": 13,
+      "file": "13_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "09_detail.jpg",
+      "source": "09_20261208204414-23ec343b-e512-4f2f-aabc-718823dc0e9e.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "08_detail.jpg"
+    },
+    {
+      "position": 14,
+      "file": "14_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "10_detail.jpg",
+      "source": "10_20261208204414-14fade62-cb91-41f2-90d6-91250c08d35c.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "09_detail.jpg"
+    },
+    {
+      "position": 15,
+      "file": "15_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "11_detail.jpg",
+      "source": "11_20261208204414-e8e30097-08b4-44b1-87e9-0af61b03bf04.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "10_detail.jpg"
+    },
+    {
+      "position": 16,
+      "file": "16_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "12_detail.jpg",
+      "source": "12_20261208204414-cce3e19a-0cc7-4a8f-92ea-730721820089.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "11_detail.jpg"
+    },
+    {
+      "position": 17,
+      "file": "17_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "15_detail.jpg",
+      "source": "15_20261208203231-f0163010-682d-4191-b8b7-f248978ea16c.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "14_detail.jpg"
     },
     {
       "position": 18,

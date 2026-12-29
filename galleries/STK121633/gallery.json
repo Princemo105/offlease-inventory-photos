@@ -77,16 +77,7 @@
     },
     {
       "position": 8,
-      "file": "08_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "10_detail.jpg",
-      "source": null,
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "08_detail.jpg"
-    },
-    {
-      "position": 9,
-      "file": "09_interior.jpg",
+      "file": "08_interior.jpg",
       "cls": "interior",
       "source_live_file": "12_interior.jpg",
       "source": null,
@@ -94,17 +85,8 @@
       "previous_staged_file": "10_interior.jpg"
     },
     {
-      "position": 10,
-      "file": "10_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "13_detail.jpg",
-      "source": null,
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "11_detail.jpg"
-    },
-    {
-      "position": 11,
-      "file": "11_interior.jpg",
+      "position": 9,
+      "file": "09_interior.jpg",
       "cls": "interior",
       "source_live_file": "15_interior.jpg",
       "source": null,
@@ -112,8 +94,8 @@
       "previous_staged_file": "12_interior.jpg"
     },
     {
-      "position": 12,
-      "file": "12_interior.jpg",
+      "position": 10,
+      "file": "10_interior.jpg",
       "cls": "interior",
       "source_live_file": "16_interior.jpg",
       "source": null,
@@ -121,8 +103,8 @@
       "previous_staged_file": "13_interior.jpg"
     },
     {
-      "position": 13,
-      "file": "13_interior.jpg",
+      "position": 11,
+      "file": "11_interior.jpg",
       "cls": "interior",
       "source_live_file": "17_interior.jpg",
       "source": null,
@@ -130,8 +112,8 @@
       "previous_staged_file": "14_interior.jpg"
     },
     {
-      "position": 14,
-      "file": "14_interior.jpg",
+      "position": 12,
+      "file": "12_interior.jpg",
       "cls": "interior",
       "source_live_file": "18_interior.jpg",
       "source": null,
@@ -139,35 +121,8 @@
       "previous_staged_file": "15_interior.jpg"
     },
     {
-      "position": 15,
-      "file": "15_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "19_detail.jpg",
-      "source": null,
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "16_detail.jpg"
-    },
-    {
-      "position": 16,
-      "file": "16_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "20_detail.jpg",
-      "source": null,
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "17_detail.jpg"
-    },
-    {
-      "position": 17,
-      "file": "17_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "21_detail.jpg",
-      "source": null,
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "18_detail.jpg"
-    },
-    {
-      "position": 18,
-      "file": "18_interior.jpg",
+      "position": 13,
+      "file": "13_interior.jpg",
       "cls": "interior",
       "source_live_file": "22_interior.jpg",
       "source": null,
@@ -175,8 +130,8 @@
       "previous_staged_file": "19_interior.jpg"
     },
     {
-      "position": 19,
-      "file": "19_interior.jpg",
+      "position": 14,
+      "file": "14_interior.jpg",
       "cls": "interior",
       "source_live_file": "23_interior.jpg",
       "source": null,
@@ -184,8 +139,8 @@
       "previous_staged_file": "20_interior.jpg"
     },
     {
-      "position": 20,
-      "file": "20_interior.jpg",
+      "position": 15,
+      "file": "15_interior.jpg",
       "cls": "interior",
       "source_live_file": "25_interior.jpg",
       "source": null,
@@ -193,8 +148,8 @@
       "previous_staged_file": "22_interior.jpg"
     },
     {
-      "position": 21,
-      "file": "21_interior.jpg",
+      "position": 16,
+      "file": "16_interior.jpg",
       "cls": "interior",
       "source_live_file": "26_interior.jpg",
       "source": null,
@@ -202,13 +157,58 @@
       "previous_staged_file": "23_interior.jpg"
     },
     {
-      "position": 22,
-      "file": "22_interior.jpg",
+      "position": 17,
+      "file": "17_interior.jpg",
       "cls": "interior",
       "source_live_file": "27_interior.jpg",
       "source": null,
       "treatment": "26flare_strict_showroom_retouch",
       "previous_staged_file": "24_interior.jpg"
+    },
+    {
+      "position": 18,
+      "file": "18_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "10_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "08_detail.jpg"
+    },
+    {
+      "position": 19,
+      "file": "19_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "13_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "11_detail.jpg"
+    },
+    {
+      "position": 20,
+      "file": "20_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "19_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "16_detail.jpg"
+    },
+    {
+      "position": 21,
+      "file": "21_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "20_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "17_detail.jpg"
+    },
+    {
+      "position": 22,
+      "file": "22_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "21_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "18_detail.jpg"
     }
   ],
   "dropped": [

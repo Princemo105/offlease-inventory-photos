@@ -70,61 +70,7 @@
     },
     {
       "position": 7,
-      "file": "07_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "07_detail.jpg",
-      "source": "02.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "07_detail.jpg"
-    },
-    {
-      "position": 8,
-      "file": "08_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "08_detail.jpg",
-      "source": "04.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "08_detail.jpg"
-    },
-    {
-      "position": 9,
-      "file": "09_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "10_detail.jpg",
-      "source": "08.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "09_detail.jpg"
-    },
-    {
-      "position": 10,
-      "file": "10_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "11_detail.jpg",
-      "source": "09.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "10_detail.jpg"
-    },
-    {
-      "position": 11,
-      "file": "11_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "12_detail.jpg",
-      "source": "10.jpg",
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "11_detail.jpg"
-    },
-    {
-      "position": 12,
-      "file": "12_detail.jpg",
-      "cls": "detail",
-      "source_live_file": "14_detail.jpg",
-      "source": null,
-      "treatment": "26flare_strict_showroom_retouch",
-      "previous_staged_file": "12_detail.jpg"
-    },
-    {
-      "position": 13,
-      "file": "13_interior.jpg",
+      "file": "07_interior.jpg",
       "cls": "interior",
       "source_live_file": "15_interior.jpg",
       "source": null,
@@ -132,8 +78,8 @@
       "previous_staged_file": "13_interior.jpg"
     },
     {
-      "position": 14,
-      "file": "14_interior.jpg",
+      "position": 8,
+      "file": "08_interior.jpg",
       "cls": "interior",
       "source_live_file": "16_interior.jpg",
       "source": "20.jpg",
@@ -141,13 +87,67 @@
       "previous_staged_file": "14_interior.jpg"
     },
     {
-      "position": 15,
-      "file": "15_interior.jpg",
+      "position": 9,
+      "file": "09_interior.jpg",
       "cls": "interior",
       "source_live_file": "17_interior.jpg",
       "source": "21.jpg",
       "treatment": "26flare_strict_showroom_retouch",
       "previous_staged_file": "15_interior.jpg"
+    },
+    {
+      "position": 10,
+      "file": "10_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "07_detail.jpg",
+      "source": "02.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "07_detail.jpg"
+    },
+    {
+      "position": 11,
+      "file": "11_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "08_detail.jpg",
+      "source": "04.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "08_detail.jpg"
+    },
+    {
+      "position": 12,
+      "file": "12_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "10_detail.jpg",
+      "source": "08.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "09_detail.jpg"
+    },
+    {
+      "position": 13,
+      "file": "13_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "11_detail.jpg",
+      "source": "09.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "10_detail.jpg"
+    },
+    {
+      "position": 14,
+      "file": "14_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "12_detail.jpg",
+      "source": "10.jpg",
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "11_detail.jpg"
+    },
+    {
+      "position": 15,
+      "file": "15_detail.jpg",
+      "cls": "detail",
+      "source_live_file": "14_detail.jpg",
+      "source": null,
+      "treatment": "26flare_strict_showroom_retouch",
+      "previous_staged_file": "12_detail.jpg"
     },
     {
       "position": 16,
