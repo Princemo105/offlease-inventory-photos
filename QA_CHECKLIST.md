@@ -22,3 +22,5 @@ In any vehicle studio cover, hero (`heroes/<STOCK>.jpg`), or gallery composite (
   4. Detail / wheel / close-up shots
 - [ ] **Disclosed stock photos**: Vehicles carrying the `STOCK PHOTO — ACTUAL VEHICLE PHOTOS COMING SOON` disclosure banner (e.g., `STK130698`, `059352T`, `STK8L615043`, `STK030530`) keep their disclosure banner and are skipped by the composite guard.
 - [ ] **Dual-site & DealerCenter 1-for-1 parity**: `offleaseonly.com`, `offleaseonline.com`, and DealerCenter must carry the exact same QC-approved gallery.
+
+- galleries/index.json: every `hero` must be the absolute https URL equal to `photos[0]` (enforced by tools/check_index.py in CI). A relative hero makes every vehicle page show only 1 photo (regression Dec 29, 2026).

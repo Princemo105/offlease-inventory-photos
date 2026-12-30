@@ -7,11 +7,15 @@ on:
       - 'heroes/**'
       - 'galleries/**/*.jpg'
       - 'tools/hero_guard.py'
+      - 'galleries/index.json'
+      - 'tools/check_index.py'
   pull_request:
     paths:
       - 'heroes/**'
       - 'galleries/**/*.jpg'
       - 'tools/hero_guard.py'
+      - 'galleries/index.json'
+      - 'tools/check_index.py'
 
 jobs:
   hero-guard:
@@ -31,6 +35,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install opencv-python-headless pillow numpy
+
+      - name: Validate galleries/index.json loader contract
+        run: python tools/check_index.py
 
       - name: Collect changed vehicle images
         id: changed
