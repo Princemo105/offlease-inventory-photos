@@ -1,7 +1,7 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries",
   "generated": "2026-12-29T18:04:45",
-  "photo_count": 4860,
+  "photo_count": 4858,
   "vehicle_count": 225,
   "vehicles": {
     "027060": {
@@ -84,7 +84,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "interior",
         "interior",
         "interior",
@@ -105,7 +104,6 @@
       "photos": [
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/01_exterior_hero.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/02_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/03_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/04_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/05_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/06_exterior.jpg",
@@ -1096,7 +1094,6 @@
         "exterior",
         "exterior",
         "exterior",
-        "exterior",
         "interior",
         "interior",
         "interior",
@@ -1113,7 +1110,6 @@
       "photos": [
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/01_exterior_hero.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/02_exterior.jpg",
-        "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/03_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/04_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/05_exterior.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/06_exterior.jpg",
