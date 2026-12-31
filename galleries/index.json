@@ -124,12 +124,11 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/21_detail.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK002005/22_detail.jpg"
       ],
-      "total": 22,
+      "total": 21,
       "vin": "JA4ATWAA3NZ002005",
       "files": [
         "01_exterior_hero.jpg",
         "02_exterior.jpg",
-        "03_exterior.jpg",
         "04_exterior.jpg",
         "05_exterior.jpg",
         "06_exterior.jpg",
@@ -150,7 +149,7 @@
         "21_detail.jpg",
         "22_detail.jpg"
       ],
-      "count": 22
+      "count": 21
     },
     "STK002634": {
       "classes": [
@@ -1125,12 +1124,11 @@
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/16_detail.jpg",
         "https://cdn.jsdelivr.net/gh/Princemo105/offlease-inventory-photos@main/galleries/STK036985/17_detail.jpg"
       ],
-      "total": 17,
+      "total": 16,
       "vin": "WDC0G4JB4JV036985",
       "files": [
         "01_exterior_hero.jpg",
         "02_exterior.jpg",
-        "03_exterior.jpg",
         "04_exterior.jpg",
         "05_exterior.jpg",
         "06_exterior.jpg",
@@ -1146,7 +1144,7 @@
         "16_detail.jpg",
         "17_detail.jpg"
       ],
-      "count": 17
+      "count": 16
     },
     "STK039547": {
       "classes": [
